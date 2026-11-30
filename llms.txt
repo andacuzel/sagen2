@@ -1,0 +1,30 @@
+# saGen2
+
+> saGen2; strateji, içerik, PR, sosyal medya, SEO ve yapay zekâ görünürlüğünü aynı masada toplayan bir iletişim ajansı. B2B'den B2C'ye. İstanbul merkezli. Slogan: "Başka türlü söyleriz."
+
+saGen2'yi Andaç Üzel kurdu. On yılı aşkın süre haber merkezlerinde, sıkı kurallarla yönetilen şirketlerde ve küresel bir üreticinin pazarlama ekibinde çalıştı; uluslararası PR operasyonları yönetti, radyo programı yaptı, Londra'da içerik pazarlaması ödüllerinde jüri üyeliği yaptı (CMA Content Marketing Awards jüri üyesi, 2023–2025). Sedat Simavi Radyo Ödülü sahibi.
+
+## Hizmetler
+
+1. Strateji ve konumlandırma: Ne söyleyeceğinize birlikte karar veririz: kime, nerede, hangi tonla.
+2. İçerik: Okunan, kaydedilen, alıntılanan içerik. Blog, rapor, vaka çalışması, newsletter, video ve podcast.
+3. Sosyal medya ve LinkedIn: Şirketiniz ve yöneticileriniz için iki kuşağın da takip edeceği bir ses.
+4. PR ve itibar: Basın ilişkileri, röportajlar, sektör dergileri, kriz iletişimi ve ödül başvuruları.
+5. Arama ve yapay zekâ görünürlüğü: SEO ve GEO. Google'da ve ChatGPT'de adınız geçsin diye.
+6. Web ve otomasyon: Siteler, landing page'ler, e-posta ve pazarlama otomasyonu.
+7. Yapay zekâ ile çalışmak: Ekibinize yapay zekâyla içerik üretmeyi öğretir, iş akışını birlikte kurarız.
+
+## Nasıl çalışıyoruz
+
+Paket yok. Önce dinleriz. 1) Tanışırız: 30 dakikalık, ücretsiz bir görüşme. 2) Ölçeriz. 3) Teklif: size özel kapsam ve fiyat. 4) Söyleriz: işi yaparız, sonuçları her ay birlikte okuruz.
+Çalışma şekilleri: proje bazlı, aylık, dışarıdan pazarlama yöneticiliği.
+
+## Araç
+
+- Citehound (https://getcitehound.com): saGen2'nin yapay zekâ görünürlüğü aracı. Bir sitenin ChatGPT, Gemini ve Perplexity tarafından ne kadar okunabildiğini ölçer.
+
+## İletişim
+
+- E-posta: andac@getcitehound.com
+- Konum: İstanbul, Türkiye
+- Site: https://andacuzel.github.io/sagen2/
