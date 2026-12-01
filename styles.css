@@ -106,9 +106,15 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
 .hdr-r { display: flex; align-items: center; gap: 10px; order: 3; }
 .nav { margin-left: auto; }
 .tema-btn[hidden] { display: none; }
-.tema-btn { gap: .5em; }
-.tema-dot { width: 12px; height: 12px; border-radius: 50%; background: #FFD23F; box-shadow: 0 0 0 2px currentColor; flex: none; }
-.tema-btn[aria-pressed="true"] .tema-dot { background: #D4FF3A; }
+.tema-btn {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%; cursor: pointer;
+  background: transparent; color: inherit; border: 2px solid currentColor;
+  transition: transform .2s ease, background-color .2s ease, color .2s ease;
+}
+.tema-btn:hover { background: var(--paper); color: var(--ink); }
+.tema-btn svg { display: block; transition: transform .4s ease; }
+.tema-btn[aria-pressed="true"] svg { transform: rotate(180deg); }
 .menu-btn { display: none; }
 @media (max-width: 899.98px) {
   .nav { display: none; }

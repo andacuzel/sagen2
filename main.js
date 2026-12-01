@@ -24,8 +24,7 @@
   function syncTema() {
     var on = isElektrik();
     temaBtn.setAttribute('aria-pressed', String(on));
-    temaBtn.lastChild.nodeValue = on ? 'Klasik' : 'Elektrik';
-    temaBtn.setAttribute('aria-label', on ? 'Klasik temaya geç' : 'Elektrik temaya geç');
+    temaBtn.title = on ? 'Klasik temaya geç' : 'Elektrik temaya geç';
     if (themeMeta) themeMeta.setAttribute('content', on ? '#5B2EFF' : '#2440FF');
   }
   if (temaBtn) {
