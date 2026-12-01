@@ -103,6 +103,12 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
 .nav ul { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 32px); }
 .nav a:not(.pill) { font-weight: 500; font-size: 17px; text-decoration: none; padding: 10px 0; }
 .nav a:not(.pill):hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.hdr-r { display: flex; align-items: center; gap: 10px; order: 3; }
+.nav { margin-left: auto; }
+.tema-btn[hidden] { display: none; }
+.tema-btn { gap: .5em; }
+.tema-dot { width: 12px; height: 12px; border-radius: 50%; background: #FFD23F; box-shadow: 0 0 0 2px currentColor; flex: none; }
+.tema-btn[aria-pressed="true"] .tema-dot { background: #D4FF3A; }
 .menu-btn { display: none; }
 @media (max-width: 899.98px) {
   .nav { display: none; }

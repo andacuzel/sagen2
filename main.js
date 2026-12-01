@@ -17,6 +17,32 @@
     hdr.classList.add('solid');
   }
 
+  /* ---------- Theme toggle: A (default) <-> D (?tema=elektrik) ---------- */
+  var temaBtn = d.getElementById('tema-btn');
+  var themeMeta = d.querySelector('meta[name="theme-color"]');
+  function isElektrik() { return root.getAttribute('data-tema') === 'elektrik'; }
+  function syncTema() {
+    var on = isElektrik();
+    temaBtn.setAttribute('aria-pressed', String(on));
+    temaBtn.lastChild.nodeValue = on ? 'Klasik' : 'Elektrik';
+    temaBtn.setAttribute('aria-label', on ? 'Klasik temaya geç' : 'Elektrik temaya geç');
+    if (themeMeta) themeMeta.setAttribute('content', on ? '#5B2EFF' : '#2440FF');
+  }
+  if (temaBtn) {
+    temaBtn.hidden = false;
+    syncTema();
+    temaBtn.addEventListener('click', function () {
+      if (isElektrik()) root.removeAttribute('data-tema');
+      else root.setAttribute('data-tema', 'elektrik');
+      syncTema();
+      try {
+        var u = new URL(location.href);
+        if (isElektrik()) u.searchParams.set('tema', 'elektrik'); else u.searchParams.delete('tema');
+        history.replaceState(history.state, '', u.toString());
+      } catch (e) { /* URL API missing: the colours still switch */ }
+    });
+  }
+
   /* ---------- Mobile menu ---------- */
   var btn = d.getElementById('menu-btn');
   var ov = d.getElementById('menu');
