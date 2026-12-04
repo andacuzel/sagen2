@@ -265,6 +265,8 @@ p.big-line { margin-top: .7em; }
 
 /* ---------- 10. İletişim ---------- */
 .iletisim h2 { font-size: clamp(38px, 8.6vw, 156px); }
+.alt-contact { margin: 16px 0 0; font-size: 17px; color: var(--paper); }
+.alt-contact a { font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .foot {
   display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px;
   margin-top: clamp(80px, 14vh, 160px); padding-top: 22px; border-top: 2px solid var(--paper);
