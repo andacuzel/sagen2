@@ -16,4 +16,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://andacuzel.github.io/sagen2/sitemap.xml
+Sitemap: https://sagen2.com/sitemap.xml
