@@ -109,6 +109,11 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
 .nav a:not(.pill):hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .hdr-r { display: flex; align-items: center; gap: 10px; order: 3; }
 .nav { margin-left: auto; }
+.lang { display: flex; align-items: center; font-family: var(--fb); font-weight: 600; font-size: 15px; line-height: 1; }
+.lang a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 5px; text-decoration: none; color: inherit; border-bottom: 2px solid transparent; }
+.lang a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.lang a[aria-current="page"] { color: var(--accent); }
+.lang span { opacity: .7; }
 .tema-btn[hidden] { display: none; }
 .tema-btn {
   display: inline-flex; align-items: center; justify-content: center; flex: none;

@@ -4,11 +4,12 @@
   'use strict';
   var d = document;
   var root = d.documentElement;
+  var EN = (root.getAttribute('lang') || '').slice(0, 2) === 'en';
   var hasIO = 'IntersectionObserver' in window;
 
   /* ---------- Header: transparent over hero, solid after ---------- */
   var hdr = d.getElementById('hdr');
-  var hero = d.getElementById('ust');
+  var hero = d.querySelector('.hero');
   if (hdr && hero && hasIO) {
     new IntersectionObserver(function (entries) {
       hdr.classList.toggle('solid', !entries[0].isIntersecting);
@@ -24,7 +25,8 @@
   function syncTema() {
     var on = isElektrik();
     temaBtn.setAttribute('aria-pressed', String(on));
-    temaBtn.title = on ? 'Klasik temaya geç' : 'Elektrik temaya geç';
+    temaBtn.title = EN ? (on ? 'Switch to classic theme' : 'Switch to electric theme')
+                       : (on ? 'Klasik temaya geç' : 'Elektrik temaya geç');
     if (themeMeta) themeMeta.setAttribute('content', on ? '#5B2EFF' : '#2440FF');
   }
   if (temaBtn) {
@@ -81,9 +83,14 @@
 
   /* ---------- Section 9: real time on page ---------- */
   var sure = d.getElementById('sure');
-  var okud = d.getElementById('okudunuz');
+  var okud = d.querySelector('.okudunuz');
   function fmt(total) {
     var m = Math.floor(total / 60), s = total % 60;
+    if (EN) {
+      var sec = function (n) { return n + (n === 1 ? ' second' : ' seconds'); };
+      if (m < 1) return sec(total);
+      return m + (m === 1 ? ' minute' : ' minutes') + (s ? ' ' + sec(s) : '');
+    }
     if (m < 1) return total + ' saniye';
     return m + ' dakika' + (s ? ' ' + s + ' saniye' : '');
   }
@@ -117,19 +124,19 @@
         gsap.set(words, { y: 30, opacity: 0 });
         var per = 0.9 / Math.max(1, sw.length);
         var tl = gsap.timeline({
-          delay: sec.id === 'ust' ? 0.25 : 0,
+          delay: sec.classList.contains('hero') ? 0.25 : 0,
           scrollTrigger: { trigger: sec, start: 'top 72%', toggleActions: 'play none none none' }
         });
         tl.to(sw, { '--s': 1, duration: per, ease: 'none', stagger: per })
           .to(words, { y: 0, opacity: 1, duration: 0.7, ease: 'power3.out', stagger: 0.06 }, '+=0.12');
-        if (sec.id === 'ust') {
+        if (sec.classList.contains('hero')) {
           // The hero hook stays static: the hero is fully in view on load, so it is already "70% scrolled".
           tl.from($('.lead, .btns', sec), { y: 20, opacity: 0, duration: 0.6, ease: 'power2.out', stagger: 0.1 }, '-=0.35');
         }
       });
 
       /* Hook lines in non-pinned sections */
-      $('.s:not(.pinsec):not(#ust)').forEach(function (sec) {
+      $('.s:not(.pinsec):not(.hero)').forEach(function (sec) {
         var hook = sec.querySelector('.hook');
         if (!hook) return;
         gsap.from(hook, {
@@ -215,7 +222,7 @@
       });
 
       /* Section headlines that aren't strike sections */
-      $('#olcum h2, #surec h2, #hakkimizda h2, #okudunuz h2, #okudunuz .time').forEach(function (h) {
+      $('.citehound h2, .surec h2, .hakkimizda h2, .okudunuz h2, .okudunuz .time').forEach(function (h) {
         gsap.from(h, {
           y: 40, opacity: 0, duration: 0.8, ease: 'power3.out',
           scrollTrigger: { trigger: h, start: 'top 85%', toggleActions: 'play none none none' }
