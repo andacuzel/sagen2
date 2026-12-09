@@ -20,6 +20,10 @@ saGen2'yi Andaç Üzel kurdu. On yılı aşkın süre haber merkezlerinde, sık�
 Paket yok. Önce dinleriz. 1) Tanışırız: 30 dakikalık, ücretsiz bir görüşme. 2) Ölçeriz. 3) Sorarız: doğru soruları sorarız (kime, nerede, ne kadar?), ardından size özel kapsam ve fiyatı çıkarırız. 4) Söyleriz: işi yaparız, sonuçları her ay birlikte okuruz.
 Çalışma şekilleri: proje bazlı, aylık, dışarıdan pazarlama yöneticiliği.
 
+## Sayfalar
+
+- ChatGPT görünürlüğü ve reklamları (https://sagen2.com/chatgpt/): ChatGPT işletme profili kurulumu, 30 günlük ChatGPT reklam testi ve aylık ChatGPT görünürlük takibi için lansman paketleri, fiyatlar ve sık sorulanlar.
+
 ## Araç
 
 - Citehound (https://getcitehound.com): saGen2'nin yapay zekâ görünürlüğü aracı. Bir sitenin ChatGPT, Gemini ve Perplexity tarafından ne kadar okunabildiğini ölçer.
