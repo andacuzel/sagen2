@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/chatgpt/chatgpt.css">
+<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261209d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
   ]
 }
 </script>
-<script defer src="/chatgpt/chatgpt.js"></script>
+<script defer src="/chatgpt/chatgpt.js?v=20261209d"></script>
 </head>
 <body>
 
@@ -142,7 +142,6 @@
         <a class="btn btn-lime" href="https://calendar.app.google/d4jYqg6jtDRkWPzV8" target="_blank" rel="noopener">15 dakikalık görüşme ayarla</a>
         <a class="tlink" href="#paketler">Paketlere bak ↓</a>
       </div>
-      <p class="micro r-hero" style="--i:5">Form yok, çerez yok. Takvimden bir saat seçin, gerisini konuşalım.</p>
     </div>
     <div class="hero-visual r-hero" style="--i:6" aria-hidden="true">
       <div class="chat-card" id="live-card">
@@ -241,48 +240,6 @@
   </div>
 </section>
 
-<!-- D2. Asistan demosu -->
-<section class="sec cream asst" id="asistan" aria-labelledby="h-asst">
-  <div class="wrap">
-    <p class="pill-kicker" data-r>Yakında Türkiye'de</p>
-    <h2 class="h2 asst-h" id="h-asst" data-r>Müşterinizi ChatGPT asistanınız karşılayacak</h2>
-    <p class="body-l asst-intro" data-r>ChatGPT'de adınız geçtiğinde müşteri profilinizi açıp doğrudan işletmenizin asistanıyla konuşabilecek. Asistan sizin verdiğiniz bilgilerle cevap verecek, satın alma için müşteriyi sitenize gönderecek. Nasıl çalışacağını deneyin:</p>
-    <div class="asst-grid">
-      <div class="demo" data-r>
-        <div class="demo-top">
-          <span class="demo-av" aria-hidden="true">Ö</span>
-          <span class="demo-name">Örnek Defter Co.<span class="demo-check" role="img" aria-label="doğrulanmış"></span></span>
-          <span class="demo-tag">Canlandırma · örnek marka</span>
-        </div>
-        <div class="demo-log" id="demo-log" role="log" aria-live="polite" aria-label="Örnek asistan sohbeti" tabindex="0">
-          <div class="msg msg-bot" data-greet><p>Merhaba! Defterlerimiz, takvimlerimiz, kargo ve iade hakkında ne sormak istersiniz?</p></div>
-        </div>
-        <div class="demo-toast" id="demo-toast" role="status" aria-live="polite"></div>
-        <div class="demo-chips" role="group" aria-label="Örnek sorular">
-          <button class="chip" type="button" data-q="0">A5 ile A6 defter arasındaki fark ne?</button>
-          <button class="chip" type="button" data-q="1">Kargo ne kadar sürer?</button>
-          <button class="chip" type="button" data-q="2">İade edebilir miyim?</button>
-          <button class="chip" type="button" data-q="3">Hediye için ne önerirsin?</button>
-          <button class="chip" type="button" data-q="4">Siparişim nerede?</button>
-        </div>
-        <p class="demo-reset-row"><button class="demo-reset" id="demo-reset" type="button" hidden>Sıfırla</button></p>
-      </div>
-      <aside class="prep" data-r aria-labelledby="h-prep">
-        <h3 id="h-prep">Asistanın bildiği her şeyi biz hazırlıyoruz</h3>
-        <ol class="prep-list">
-          <li data-src="1"><span class="prep-ic" aria-hidden="true"></span><div><h4>Sık sorulan sorular</h4><p>Müşterilerinizin en çok sorduğu 20–30 soru ve doğru cevapları.</p></div></li>
-          <li data-src="2"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kargo ve iade politikaları</h4><p>Asistanın yanlış bilgi vermemesi için net ve güncel metinler.</p></div></li>
-          <li data-src="3"><span class="prep-ic" aria-hidden="true"></span><div><h4>Ürün bilgileri ve feed</h4><p>Fiyat, stok ve ürün farklarını içeren düzenli ürün listesi.</p></div></li>
-          <li data-src="4"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kurallar ve ton</h4><p>Asistanın asla vaat etmeyeceği şeyler (özel indirim, kesin teslim tarihi) ve nasıl konuşacağı.</p></div></li>
-        </ol>
-        <p class="prep-done" id="prep-done" hidden>Hepsi hazır. Asistan açıldığı gün yayındasınız.</p>
-        <p class="prep-note">Asistan özelliği şu an yalnızca ABD'de açık; Türkiye için açıklanmış bir tarih yok. Bu hazırlık bugün de işe yarar: ChatGPT'nin işletmenizi doğru anlatmasına yardım eder, sitenizdeki SSS ve müşteri hizmetleri için de kullanılır.</p>
-      </aside>
-    </div>
-    <p class="asst-foot" data-r>Bu hazırlık İşletme Profili ve Görünürlük+ paketlerine dahildir. <a class="tlink tlink-dark" href="#paketler">Paketlere bak ↓</a></p>
-  </div>
-</section>
-
 <!-- E. 30 saniyelik test -->
 <section class="sec ink" id="test" aria-labelledby="h-test">
   <div class="wrap">
@@ -360,6 +317,48 @@
   </div>
 </section>
 
+<!-- D2. Asistan demosu -->
+<section class="sec white asst" id="asistan" aria-labelledby="h-asst">
+  <div class="wrap">
+    <p class="pill-kicker" data-r>Yakında Türkiye'de</p>
+    <h2 class="h2 asst-h" id="h-asst" data-r>Müşterinizi ChatGPT asistanınız karşılayacak</h2>
+    <p class="body-l asst-intro" data-r>ChatGPT'de adınız geçtiğinde müşteri profilinizi açıp doğrudan işletmenizin asistanıyla konuşabilecek. Asistan sizin verdiğiniz bilgilerle cevap verecek, satın alma için müşteriyi sitenize gönderecek. Nasıl çalışacağını deneyin:</p>
+    <div class="asst-grid">
+      <div class="demo" data-r>
+        <div class="demo-top">
+          <span class="demo-av" aria-hidden="true">Ö</span>
+          <span class="demo-name">Örnek Defter Co.<span class="demo-check" role="img" aria-label="doğrulanmış"></span></span>
+          <span class="demo-tag">Canlandırma · örnek marka</span>
+        </div>
+        <div class="demo-log" id="demo-log" role="log" aria-live="polite" aria-label="Örnek asistan sohbeti" tabindex="0">
+          <div class="msg msg-bot" data-greet><p>Merhaba! Defterlerimiz, takvimlerimiz, kargo ve iade hakkında ne sormak istersiniz?</p></div>
+        </div>
+        <div class="demo-toast" id="demo-toast" role="status" aria-live="polite"></div>
+        <div class="demo-chips" role="group" aria-label="Örnek sorular">
+          <button class="chip" type="button" data-q="0">A5 ile A6 defter arasındaki fark ne?</button>
+          <button class="chip" type="button" data-q="1">Kargo ne kadar sürer?</button>
+          <button class="chip" type="button" data-q="2">İade edebilir miyim?</button>
+          <button class="chip" type="button" data-q="3">Hediye için ne önerirsin?</button>
+          <button class="chip" type="button" data-q="4">Siparişim nerede?</button>
+        </div>
+        <p class="demo-reset-row"><button class="demo-reset" id="demo-reset" type="button" hidden>Sıfırla</button></p>
+      </div>
+      <aside class="prep" data-r aria-labelledby="h-prep">
+        <h3 id="h-prep">Asistanın bildiği her şeyi biz hazırlıyoruz</h3>
+        <ol class="prep-list">
+          <li data-src="1"><span class="prep-ic" aria-hidden="true"></span><div><h4>Sık sorulan sorular</h4><p>Müşterilerinizin en çok sorduğu 20–30 soru ve doğru cevapları.</p></div></li>
+          <li data-src="2"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kargo ve iade politikaları</h4><p>Asistanın yanlış bilgi vermemesi için net ve güncel metinler.</p></div></li>
+          <li data-src="3"><span class="prep-ic" aria-hidden="true"></span><div><h4>Ürün bilgileri ve feed</h4><p>Fiyat, stok ve ürün farklarını içeren düzenli ürün listesi.</p></div></li>
+          <li data-src="4"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kurallar ve ton</h4><p>Asistanın asla vaat etmeyeceği şeyler (özel indirim, kesin teslim tarihi) ve nasıl konuşacağı.</p></div></li>
+        </ol>
+        <p class="prep-done" id="prep-done" hidden>Hepsi hazır. Asistan açıldığı gün yayındasınız.</p>
+        <p class="prep-note">Asistan özelliği şu an yalnızca ABD'de açık; Türkiye için açıklanmış bir tarih yok. Bu hazırlık bugün de işe yarar: ChatGPT'nin işletmenizi doğru anlatmasına yardım eder, sitenizdeki SSS ve müşteri hizmetleri için de kullanılır.</p>
+      </aside>
+    </div>
+    <p class="asst-foot" data-r>Bu hazırlık İşletme Profili ve Görünürlük+ paketlerine dahildir. <a class="tlink tlink-dark" href="#paketler">Paketlere bak ↑</a></p>
+  </div>
+</section>
+
 <!-- G. Nasıl çalışıyoruz? -->
 <section class="sec cream nasil" id="nasil" aria-labelledby="h-nasil">
   <div class="wrap">
@@ -373,22 +372,6 @@
         <li class="step"><span class="step-n" aria-hidden="true">4</span><h3>Ölçüm ve rapor</h3><p>Neyin işe yaradığını rakamlarla görürsünüz. İşe yaramayanı da açıkça söyleriz.</p></li>
       </ol>
     </div>
-  </div>
-  <div class="strip">
-    <p class="wrap strip-text"><span data-r style="--i:0">Hesap sizin.</span> <span data-r style="--i:1">Bütçe sizin.</span> <span data-r style="--i:2">Veri sizin.</span> <span data-r style="--i:3" class="lime">Biz yönetiriz.</span></p>
-  </div>
-</section>
-
-<!-- H. Neden biz -->
-<section class="sec white" id="neden-biz" aria-labelledby="h-neden">
-  <div class="wrap">
-    <h2 class="h2" id="h-neden" data-r>Bunu neden biz yapıyoruz?</h2>
-    <p class="body-l narrow" data-r>Yapay zekâ görünürlüğünü ölçen kendi aracımız Citehound'u geliştirdik. Aralık 2026'da Türkiye'de farklı sektörlerde yapay zekânın hangi markaları söylediğini tek tek test ettiğimiz “Yapay zekâ kimi söylüyor?” raporunu hazırladık. Yani bu kanala dışarıdan bakmıyoruz; her gün içinde çalışıyoruz.</p>
-    <ul class="tiles">
-      <li class="tile" data-r style="--i:0"><h3>Citehound</h3><p>Sitenizin yapay zekâ tarayıcılarına açık olup olmadığını ve ChatGPT'de ne sıklıkla anıldığınızı ölçen aracımız.</p><a class="tlink tlink-dark" href="https://getcitehound.com" target="_blank" rel="noopener">getcitehound.com →</a></li>
-      <li class="tile" data-r style="--i:1"><h3>Yapay zekâ kimi söylüyor?</h3><p>Türkiye'de yedi sektörde ChatGPT, Gemini, Perplexity ve Google'a elle sorduğumuz soruların sonuçları.</p></li>
-      <li class="tile" data-r style="--i:2"><h3>Tek ekip</h3><p>Strateji, içerik, tasarım ve video aynı masada. Reklamı kuran ekip, profili yazan ekiple aynı.</p></li>
-    </ul>
   </div>
 </section>
 
