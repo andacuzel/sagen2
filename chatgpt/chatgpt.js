@@ -103,6 +103,80 @@
     blocks.forEach(function (b) { io2.observe(b); });
   }
 
+
+  /* ---------- D2: scripted assistant demo (no input, nothing leaves the page) ---------- */
+  var log = d.getElementById('demo-log');
+  if (log) {
+    var QA = [
+      { a: "A6 cep boyu, yaklaşık 10,5 × 14,8 cm; çantada kolayca taşınır. A5 bunun iki katı büyüklükte ve masa başında not almak için daha rahat. Günlük kısa notlar için A6'yı, toplantı ve ders için A5'i öneririm.", b: 'Kaynak: Ürün bilgileri', s: 3 },
+      { a: "Siparişler 1–2 iş günü içinde kargoya verilir. Türkiye geneline teslimat genellikle 2–4 iş günü sürer.", b: 'Kaynak: Kargo politikası', s: 2 },
+      { a: "Kullanılmamış ürünleri teslimden sonraki 14 gün içinde iade edebilirsiniz. Kişiye özel baskılı ürünlerde iade yapılamıyor.", b: 'Kaynak: İade politikası', s: 2 },
+      { a: "Küçük bir hediye için A6 defter seti, daha özel bir şey için masa takvimi ve defter ikilisi güzel olur. Hepsini sitemizde görebilirsiniz.", b: 'Kaynak: Sık sorulan sorular', s: 1, go: true },
+      { a: "Sipariş takibini buradan yapamıyorum. Sipariş numaranızla sitemizdeki takip sayfasına bakabilir ya da bize e-postayla ulaşabilirsiniz.", b: 'Kural: Sipariş bilgisine erişim yok', s: 4, rule: true,
+        note: "Asistan sipariş bilgilerinize erişmez. Sipariş, iade ve kargo takibi sizin kanallarınızda kalır." }
+    ];
+    var chips = $('.chip'), resetBtn = d.getElementById('demo-reset'), toast = d.getElementById('demo-toast'), done = d.getElementById('prep-done');
+    var prepItems = $('.prep-list li'), queue = Promise.resolve(), gen = 0, toastT;
+    var el = function (tag, cls, text) { var e = d.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var scrollDown = function () { log.scrollTop = log.scrollHeight; };
+    var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+    function check(n) {
+      var li = prepItems[n - 1]; if (!li) return;
+      if (!li.classList.contains('on')) {
+        li.classList.add('on');
+        if (motion) { li.classList.add('pulse'); setTimeout(function () { li.classList.remove('pulse'); }, 800); }
+      }
+      if (prepItems.every(function (x) { return x.classList.contains('on'); })) done.hidden = false;
+    }
+    function ask(i) {
+      var my = gen, qa = QA[i];
+      return queue = queue.then(function () {
+        if (my !== gen) return;
+        var u = el('div', 'msg msg-user'); u.appendChild(el('p', null, chips[i].textContent)); log.appendChild(u); scrollDown();
+        var bot = el('div', 'msg msg-bot'), p = el('p');
+        var finish = function () {
+          var badge = el('span', 'src' + (qa.rule ? ' src-rule' : ''), qa.b); bot.appendChild(badge);
+          if (qa.go) {
+            var go = el('button', 'go', 'Ürünleri sitede gör →'); go.type = 'button';
+            go.addEventListener('click', function () {
+              toast.textContent = 'Gerçek asistanda bu düğme müşteriyi sizin sitenize götürür. Satış sizin sitenizde gerçekleşir.';
+              toast.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function () { toast.classList.remove('show'); }, 4000);
+            });
+            bot.insertBefore(go, badge);
+          }
+          if (qa.note) bot.appendChild(el('p', 'annot', qa.note));
+          check(qa.s); scrollDown();
+        };
+        if (!motion) { p.textContent = qa.a; bot.appendChild(p); log.appendChild(bot); finish(); return; }
+        var typing = el('div', 'typing'); typing.setAttribute('aria-label', 'yazıyor'); typing.innerHTML = '<i></i><i></i><i></i>';
+        log.appendChild(typing); scrollDown();
+        return wait(800).then(function () {
+          if (my !== gen) return;
+          typing.remove(); bot.appendChild(p); log.appendChild(bot);
+          bot.setAttribute('aria-hidden', 'true'); // announce once, when complete
+          var words = qa.a.split(' '), k = 0;
+          return new Promise(function (res) {
+            (function next() {
+              if (my !== gen) return res();
+              p.textContent = words.slice(0, ++k).join(' '); scrollDown();
+              if (k < words.length) setTimeout(next, 45); else { bot.removeAttribute('aria-hidden'); finish(); res(); }
+            })();
+          });
+        });
+      });
+    }
+    chips.forEach(function (c, i) {
+      c.addEventListener('click', function () { c.classList.add('used'); resetBtn.hidden = false; ask(i); });
+    });
+    resetBtn.addEventListener('click', function () {
+      gen++; queue = Promise.resolve();
+      $('.msg, .typing', log).forEach(function (m) { if (!m.hasAttribute('data-greet')) m.remove(); });
+      chips.forEach(function (c) { c.classList.remove('used'); });
+      prepItems.forEach(function (li) { li.classList.remove('on', 'pulse'); });
+      done.hidden = true; toast.classList.remove('show'); resetBtn.hidden = true; log.scrollTop = 0; chips[0].focus();
+    });
+  }
+
   /* ---------- E: copy to the visitor's own clipboard ---------- */
   var status = d.getElementById('copy-status');
   function fallbackCopy(text) {

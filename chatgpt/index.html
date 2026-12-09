@@ -113,6 +113,7 @@
         { "@type": "Question", "name": "İşletme profilini sahiplenmek için ne gerekiyor?", "acceptedAnswer": { "@type": "Answer", "text": "Bir web siteniz ve doğrulama için domain, işletme e-postası ya da işletme telefonunuz yeterli. Ardından işletmeyi temsil eden kişinin kimlik doğrulaması yapılır. Teknik adımları biz hazırlarız; size onay vermek kalır." } },
         { "@type": "Question", "name": "Sonuçları ne zaman görürüm?", "acceptedAnswer": { "@type": "Answer", "text": "Reklamlarda ilk veriler birkaç gün içinde gelir. 30. günün sonunda devam edip etmemeye karar verecek kadar veriniz olur. Organik görünürlük daha yavaş değişir; onu aylık ölçümle takip ederiz." } },
         { "@type": "Question", "name": "Hem organik görünürlük hem reklam istiyorum. Hangi paketi almalıyım?", "acceptedAnswer": { "@type": "Answer", "text": "Görünürlük+ ile başlayıp reklam yönetimini ek olarak alabilirsiniz. Ya da önce 30 günlük ChatGPT Ads testini yapıp sonuca göre karar verebilirsiniz. Görüşmede bütçenize göre en mantıklı sırayı birlikte çıkarırız." } },
+        { "@type": "Question", "name": "Yakında gelecek yapay zekâ asistanı ne yapacak?", "acceptedAnswer": { "@type": "Answer", "text": "ChatGPT'de adınız geçtiğinde müşteri profilinizi açıp doğrudan işletmenizin asistanıyla konuşabilecek. Asistan sizin verdiğiniz ürün, fiyat ve politika bilgileriyle cevap verecek ve satın alma için müşteriyi sitenize yönlendirecek. Sipariş takibi ya da ödeme yapmıyor. Özellik şu an yalnızca ABD'de açık; biz gereken her şeyi bugünden hazırlıyoruz ki Türkiye'ye geldiği gün yayına alabilin." } },
         { "@type": "Question", "name": "Google reklamlarımı bırakmalı mıyım?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. ChatGPT reklamlarını mevcut kanallarınızın yanında küçük bir testle başlatmanızı öneriyoruz. Sonuç gelirse bütçeyi kaydırmak sizin kararınız." } },
         { "@type": "Question", "name": "OpenAI ile bir ortaklığınız var mı?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. saGen2, OpenAI'ın resmi iş ortağı değildir. OpenAI'ın herkese açık araçlarını sizin hesabınızda, sizin adınıza yönetiyoruz." } }
       ]
@@ -240,6 +241,48 @@
   </div>
 </section>
 
+<!-- D2. Asistan demosu -->
+<section class="sec cream asst" id="asistan" aria-labelledby="h-asst">
+  <div class="wrap">
+    <p class="pill-kicker" data-r>Yakında Türkiye'de</p>
+    <h2 class="h2 asst-h" id="h-asst" data-r>Müşterinizi ChatGPT asistanınız karşılayacak</h2>
+    <p class="body-l asst-intro" data-r>ChatGPT'de adınız geçtiğinde müşteri profilinizi açıp doğrudan işletmenizin asistanıyla konuşabilecek. Asistan sizin verdiğiniz bilgilerle cevap verecek, satın alma için müşteriyi sitenize gönderecek. Nasıl çalışacağını deneyin:</p>
+    <div class="asst-grid">
+      <div class="demo" data-r>
+        <div class="demo-top">
+          <span class="demo-av" aria-hidden="true">Ö</span>
+          <span class="demo-name">Örnek Defter Co.<span class="demo-check" role="img" aria-label="doğrulanmış"></span></span>
+          <span class="demo-tag">Canlandırma · örnek marka</span>
+        </div>
+        <div class="demo-log" id="demo-log" role="log" aria-live="polite" aria-label="Örnek asistan sohbeti" tabindex="0">
+          <div class="msg msg-bot" data-greet><p>Merhaba! Defterlerimiz, takvimlerimiz, kargo ve iade hakkında ne sormak istersiniz?</p></div>
+        </div>
+        <div class="demo-toast" id="demo-toast" role="status" aria-live="polite"></div>
+        <div class="demo-chips" role="group" aria-label="Örnek sorular">
+          <button class="chip" type="button" data-q="0">A5 ile A6 defter arasındaki fark ne?</button>
+          <button class="chip" type="button" data-q="1">Kargo ne kadar sürer?</button>
+          <button class="chip" type="button" data-q="2">İade edebilir miyim?</button>
+          <button class="chip" type="button" data-q="3">Hediye için ne önerirsin?</button>
+          <button class="chip" type="button" data-q="4">Siparişim nerede?</button>
+        </div>
+        <p class="demo-reset-row"><button class="demo-reset" id="demo-reset" type="button" hidden>Sıfırla</button></p>
+      </div>
+      <aside class="prep" data-r aria-labelledby="h-prep">
+        <h3 id="h-prep">Asistanın bildiği her şeyi biz hazırlıyoruz</h3>
+        <ol class="prep-list">
+          <li data-src="1"><span class="prep-ic" aria-hidden="true"></span><div><h4>Sık sorulan sorular</h4><p>Müşterilerinizin en çok sorduğu 20–30 soru ve doğru cevapları.</p></div></li>
+          <li data-src="2"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kargo ve iade politikaları</h4><p>Asistanın yanlış bilgi vermemesi için net ve güncel metinler.</p></div></li>
+          <li data-src="3"><span class="prep-ic" aria-hidden="true"></span><div><h4>Ürün bilgileri ve feed</h4><p>Fiyat, stok ve ürün farklarını içeren düzenli ürün listesi.</p></div></li>
+          <li data-src="4"><span class="prep-ic" aria-hidden="true"></span><div><h4>Kurallar ve ton</h4><p>Asistanın asla vaat etmeyeceği şeyler (özel indirim, kesin teslim tarihi) ve nasıl konuşacağı.</p></div></li>
+        </ol>
+        <p class="prep-done" id="prep-done" hidden>Hepsi hazır. Asistan açıldığı gün yayındasınız.</p>
+        <p class="prep-note">Asistan özelliği şu an yalnızca ABD'de açık; Türkiye için açıklanmış bir tarih yok. Bu hazırlık bugün de işe yarar: ChatGPT'nin işletmenizi doğru anlatmasına yardım eder, sitenizdeki SSS ve müşteri hizmetleri için de kullanılır.</p>
+      </aside>
+    </div>
+    <p class="asst-foot" data-r>Bu hazırlık İşletme Profili ve Görünürlük+ paketlerine dahildir. <a class="tlink tlink-dark" href="#paketler">Paketlere bak ↓</a></p>
+  </div>
+</section>
+
 <!-- E. 30 saniyelik test -->
 <section class="sec ink" id="test" aria-labelledby="h-test">
   <div class="wrap">
@@ -273,6 +316,7 @@
           <li>İşletme bilgileri ve açıklamaların yazımı</li>
           <li>E-ticaret için ürün feed'i hazırlığı</li>
           <li>Citehound ile yapay zekâ taraması ve düzeltme listesi</li>
+          <li>Yapay zekâ asistanı için SSS, politika ve kural hazırlığı</li>
           <li>2 hafta sonra kontrol</li>
         </ul>
         <p class="pk-foot">Reklam bütçesi gerekmez.</p>
@@ -303,7 +347,7 @@
           <li>Başlangıçta Citehound ile teknik site analizi ve düzeltme planı</li>
           <li>Her ay ChatGPT'de anılma ölçümü ve rakip karşılaştırması</li>
           <li>Her ay yapay zekânın alıntılamaya uygun 1 içerik (SSS, karşılaştırma ya da rehber)</li>
-          <li>Profil ve ürün bilgisi güncellemeleri</li>
+          <li>Profil, ürün bilgisi ve asistan hazırlığının güncel tutulması</li>
           <li>Aylık rapor ve strateji görüşmesi</li>
         </ul>
         <p class="pk-addon"><span class="plus" aria-hidden="true">+</span>İsterseniz ChatGPT reklam yönetimi de eklenir (ayrı ücretlendirilir).</p>
@@ -358,6 +402,7 @@
       <details><summary><h3>İşletme profilini sahiplenmek için ne gerekiyor?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Bir web siteniz ve doğrulama için domain, işletme e-postası ya da işletme telefonunuz yeterli. Ardından işletmeyi temsil eden kişinin kimlik doğrulaması yapılır. Teknik adımları biz hazırlarız; size onay vermek kalır.</p></div></details>
       <details><summary><h3>Sonuçları ne zaman görürüm?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Reklamlarda ilk veriler birkaç gün içinde gelir. 30. günün sonunda devam edip etmemeye karar verecek kadar veriniz olur. Organik görünürlük daha yavaş değişir; onu aylık ölçümle takip ederiz.</p></div></details>
       <details><summary><h3>Hem organik görünürlük hem reklam istiyorum. Hangi paketi almalıyım?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Görünürlük+ ile başlayıp reklam yönetimini ek olarak alabilirsiniz. Ya da önce 30 günlük ChatGPT Ads testini yapıp sonuca göre karar verebilirsiniz. Görüşmede bütçenize göre en mantıklı sırayı birlikte çıkarırız.</p></div></details>
+      <details><summary><h3>Yakında gelecek yapay zekâ asistanı ne yapacak?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>ChatGPT'de adınız geçtiğinde müşteri profilinizi açıp doğrudan işletmenizin asistanıyla konuşabilecek. Asistan sizin verdiğiniz ürün, fiyat ve politika bilgileriyle cevap verecek ve satın alma için müşteriyi sitenize yönlendirecek. Sipariş takibi ya da ödeme yapmıyor. Özellik şu an yalnızca ABD'de açık; biz gereken her şeyi bugünden hazırlıyoruz ki Türkiye'ye geldiği gün yayına alabilin.</p></div></details>
       <details><summary><h3>Google reklamlarımı bırakmalı mıyım?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Hayır. ChatGPT reklamlarını mevcut kanallarınızın yanında küçük bir testle başlatmanızı öneriyoruz. Sonuç gelirse bütçeyi kaydırmak sizin kararınız.</p></div></details>
       <details><summary><h3>OpenAI ile bir ortaklığınız var mı?</h3><span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Hayır. saGen2, OpenAI'ın resmi iş ortağı değildir. OpenAI'ın herkese açık araçlarını sizin hesabınızda, sizin adınıza yönetiyoruz.</p></div></details>
     </div>
