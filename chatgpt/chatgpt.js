@@ -7,6 +7,36 @@
   var hasIO = 'IntersectionObserver' in window;
   var $ = function (s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); };
 
+  /* UI strings: the Turkish page (lang="tr") and the en-GB page (/en/chatgpt/) share this file */
+  var EN = (root.lang || '').toLowerCase().indexOf('en') === 0;
+  var L = EN ? {
+    q: ["Can you recommend a good stationery brand in London?", "Where should I go for breakfast in Shoreditch?", "Which accounting software is best for a small business?"],
+    qa: [
+      ["A6 is pocket-sized, about 10.5 × 14.8 cm, so it slips easily into a bag. A5 is twice the size and much easier for taking notes at a desk. I'd go for A6 for quick daily notes and A5 for meetings and lectures.", 'Source: Product information'],
+      ["Orders are dispatched within 1–2 working days. UK delivery usually takes 2–4 working days.", 'Source: Delivery policy'],
+      ["You can return unused items within 14 days of delivery. Personalised items can't be returned.", 'Source: Returns policy'],
+      ["For a small gift, an A6 notebook set works well. For something a bit more special, try the desk calendar and notebook pair. You'll find them all on our website.", 'Source: FAQs'],
+      ["I can't track orders here. Pop your order number into the tracking page on our website, or drop us an email.", 'Rule: No access to order details']
+    ],
+    note: "The assistant can't see your orders. Orders, returns and delivery tracking stay in your own channels.",
+    go: 'See the products on the website →',
+    toast: 'In the real assistant, this button takes the customer to your website. The sale happens on your site.',
+    typing: 'typing', copied: 'Copied ✓', copiedSr: 'Copied to your clipboard.', copy: 'Copy'
+  } : {
+    q: ["İstanbul'da iyi bir kırtasiye markası önerir misin?", "Kadıköy'de kahvaltı için nereye gideyim?", "KOBİ'ler için hangi muhasebe yazılımı iyi?"],
+    qa: [
+      ["A6 cep boyu, yaklaşık 10,5 × 14,8 cm; çantada kolayca taşınır. A5 bunun iki katı büyüklükte ve masa başında not almak için daha rahat. Günlük kısa notlar için A6'yı, toplantı ve ders için A5'i öneririm.", 'Kaynak: Ürün bilgileri'],
+      ["Siparişler 1–2 iş günü içinde kargoya verilir. Türkiye geneline teslimat genellikle 2–4 iş günü sürer.", 'Kaynak: Kargo politikası'],
+      ["Kullanılmamış ürünleri teslimden sonraki 14 gün içinde iade edebilirsiniz. Kişiye özel baskılı ürünlerde iade yapılamıyor.", 'Kaynak: İade politikası'],
+      ["Küçük bir hediye için A6 defter seti, daha özel bir şey için masa takvimi ve defter ikilisi güzel olur. Hepsini sitemizde görebilirsiniz.", 'Kaynak: Sık sorulan sorular'],
+      ["Sipariş takibini buradan yapamıyorum. Sipariş numaranızla sitemizdeki takip sayfasına bakabilir ya da bize e-postayla ulaşabilirsiniz.", 'Kural: Sipariş bilgisine erişim yok']
+    ],
+    note: "Asistan sipariş bilgilerinize erişmez. Sipariş, iade ve kargo takibi sizin kanallarınızda kalır.",
+    go: 'Ürünleri sitede gör →',
+    toast: 'Gerçek asistanda bu düğme müşteriyi sizin sitenize götürür. Satış sizin sitenizde gerçekleşir.',
+    typing: 'yazıyor', copied: 'Kopyalandı ✓', copiedSr: 'Metin panonuza kopyalandı.', copy: 'Kopyala'
+  };
+
   /* ---------- Header: solid after the hero ---------- */
   var hdr = d.getElementById('hdr'), hero = d.getElementById('ust'), son = d.getElementById('son'), mcta = d.getElementById('mcta');
   if (hasIO && hero) {
@@ -62,11 +92,7 @@
 
   /* ---------- Hero chat card: type, answer, ad, repeat (~7 s) ---------- */
   var card = d.getElementById('live-card'), typed = d.getElementById('typed');
-  var questions = [
-    "İstanbul'da iyi bir kırtasiye markası önerir misin?",
-    "Kadıköy'de kahvaltı için nereye gideyim?",
-    "KOBİ'ler için hangi muhasebe yazılımı iyi?"
-  ];
+  var questions = L.q;
   if (motion && card && typed) {
     var qi = 0, timers = [], running = false, visible = true;
     var later = function (fn, ms) { timers.push(setTimeout(fn, ms)); };
@@ -148,12 +174,11 @@
   var log = d.getElementById('demo-log');
   if (log) {
     var QA = [
-      { a: "A6 cep boyu, yaklaşık 10,5 × 14,8 cm; çantada kolayca taşınır. A5 bunun iki katı büyüklükte ve masa başında not almak için daha rahat. Günlük kısa notlar için A6'yı, toplantı ve ders için A5'i öneririm.", b: 'Kaynak: Ürün bilgileri', s: 3 },
-      { a: "Siparişler 1–2 iş günü içinde kargoya verilir. Türkiye geneline teslimat genellikle 2–4 iş günü sürer.", b: 'Kaynak: Kargo politikası', s: 2 },
-      { a: "Kullanılmamış ürünleri teslimden sonraki 14 gün içinde iade edebilirsiniz. Kişiye özel baskılı ürünlerde iade yapılamıyor.", b: 'Kaynak: İade politikası', s: 2 },
-      { a: "Küçük bir hediye için A6 defter seti, daha özel bir şey için masa takvimi ve defter ikilisi güzel olur. Hepsini sitemizde görebilirsiniz.", b: 'Kaynak: Sık sorulan sorular', s: 1, go: true },
-      { a: "Sipariş takibini buradan yapamıyorum. Sipariş numaranızla sitemizdeki takip sayfasına bakabilir ya da bize e-postayla ulaşabilirsiniz.", b: 'Kural: Sipariş bilgisine erişim yok', s: 4, rule: true,
-        note: "Asistan sipariş bilgilerinize erişmez. Sipariş, iade ve kargo takibi sizin kanallarınızda kalır." }
+      { a: L.qa[0][0], b: L.qa[0][1], s: 3 },
+      { a: L.qa[1][0], b: L.qa[1][1], s: 2 },
+      { a: L.qa[2][0], b: L.qa[2][1], s: 2 },
+      { a: L.qa[3][0], b: L.qa[3][1], s: 1, go: true },
+      { a: L.qa[4][0], b: L.qa[4][1], s: 4, rule: true, note: L.note }
     ];
     var chips = $('.chip'), resetBtn = d.getElementById('demo-reset'), toast = d.getElementById('demo-toast'), done = d.getElementById('prep-done');
     var prepItems = $('.prep-list li'), queue = Promise.resolve(), gen = 0, toastT;
@@ -177,9 +202,9 @@
         var finish = function () {
           var badge = el('span', 'src' + (qa.rule ? ' src-rule' : ''), qa.b); bot.appendChild(badge);
           if (qa.go) {
-            var go = el('button', 'go', 'Ürünleri sitede gör →'); go.type = 'button';
+            var go = el('button', 'go', L.go); go.type = 'button';
             go.addEventListener('click', function () {
-              toast.textContent = 'Gerçek asistanda bu düğme müşteriyi sizin sitenize götürür. Satış sizin sitenizde gerçekleşir.';
+              toast.textContent = L.toast;
               toast.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function () { toast.classList.remove('show'); }, 4000);
             });
             bot.insertBefore(go, badge);
@@ -188,7 +213,7 @@
           check(qa.s); scrollDown();
         };
         if (!motion) { p.textContent = qa.a; bot.appendChild(p); log.appendChild(bot); finish(); return; }
-        var typing = el('div', 'typing'); typing.setAttribute('aria-label', 'yazıyor'); typing.innerHTML = '<i></i><i></i><i></i>';
+        var typing = el('div', 'typing'); typing.setAttribute('aria-label', L.typing); typing.innerHTML = '<i></i><i></i><i></i>';
         log.appendChild(typing); scrollDown();
         return wait(800).then(function () {
           if (my !== gen) return;
@@ -227,8 +252,8 @@
     btn.addEventListener('click', function () {
       var text = btn.parentNode.querySelector('.prompt-text').textContent.trim();
       var done = function () {
-        btn.textContent = 'Kopyalandı ✓'; btn.classList.add('done'); if (status) status.textContent = 'Metin panonuza kopyalandı.';
-        clearTimeout(btn._t); btn._t = setTimeout(function () { btn.textContent = 'Kopyala'; btn.classList.remove('done'); if (status) status.textContent = ''; }, 2000);
+        btn.textContent = L.copied; btn.classList.add('done'); if (status) status.textContent = L.copiedSr;
+        clearTimeout(btn._t); btn._t = setTimeout(function () { btn.textContent = L.copy; btn.classList.remove('done'); if (status) status.textContent = ''; }, 2000);
       };
       if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, function () { if (fallbackCopy(text)) done(); });
       else if (fallbackCopy(text)) done();
