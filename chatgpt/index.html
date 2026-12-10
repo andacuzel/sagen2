@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261209d">
+<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261210a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,7 +63,7 @@
             "@type": "Service",
             "name": "İşletme Profili",
             "serviceType": "ChatGPT işletme profili kurulumu",
-            "description": "Tek seferlik. ChatGPT'deki profilinizi sahiplenip işletmenizi ve ürünlerinizi doğru anlatıyoruz. Yakında gelecek yapay zekâ asistanı özelliğine de hazırlıyoruz. Reklam bütçesi gerekmez.",
+            "description": "ChatGPT işletmeniz hakkında zaten bir şeyler söylüyor. Asıl soru, söylediklerinin doğru olup olmadığı. Profilinizi sahiplendiğinizde ChatGPT'nin sizin hakkınızda kullandığı resmî bilgiyi siz yönetirsiniz. Tek seferlik. Reklam bütçesi gerekmez.",
             "provider": { "@id": "https://sagen2.com/#org" },
             "areaServed": { "@type": "Country", "name": "TR" }
           }
@@ -80,7 +80,7 @@
             "@type": "Service",
             "name": "ChatGPT Ads",
             "serviceType": "ChatGPT reklam yönetimi",
-            "description": "30 günlük test kampanyası: kurulum, reklam metinleri, dönüşüm takibi, haftalık optimizasyon ve rapor. Reklam bütçesi ayrıdır, doğrudan OpenAI'a ödenir.",
+            "description": "Biri işinizle ilgili bir şey sorduğunda reklamınız cevabın hemen altında çıkar. Google'da arayan kişi bir link listesine bakar; ChatGPT'ye soran kişi çoğu zaman doğrudan bir öneri ister. Reklamınız tam o anda orada olur. 30 günlük test kampanyası; reklam bütçesi ayrıdır, doğrudan OpenAI'a ödenir.",
             "provider": { "@id": "https://sagen2.com/#org" },
             "areaServed": { "@type": "Country", "name": "TR" }
           }
@@ -121,7 +121,7 @@
   ]
 }
 </script>
-<script defer src="/chatgpt/chatgpt.js?v=20261209d"></script>
+<script defer src="/chatgpt/chatgpt.js?v=20261210a"></script>
 </head>
 <body>
 
@@ -187,17 +187,98 @@
   </div>
 </div>
 
-<!-- C. Ne değişti? -->
+<!-- B2. Ne alıyorsunuz? -->
+<section class="sec cream get" id="ne-aliyorsunuz" aria-labelledby="h-get">
+  <div class="wrap">
+    <p class="pill-kicker" data-r>Ne alıyorsunuz?</p>
+    <h2 class="h2 get-h" id="h-get" data-r>İki iş yapıyoruz. İkisi de müşterinizin sizi ChatGPT'de bulması için.</h2>
+
+    <article class="feat feat-light" data-r aria-labelledby="h-feat1">
+      <div class="feat-text">
+        <p class="feat-lbl">İşletme Profili</p>
+        <h3 id="h-feat1">ChatGPT sizi kendi ağzınızdan anlatsın</h3>
+        <p class="feat-intro">ChatGPT işletmeniz hakkında zaten bir şeyler söylüyor. Asıl soru, söylediklerinin doğru olup olmadığı. Profilinizi sahiplendiğinizde ChatGPT'nin sizin hakkınızda kullandığı resmî bilgiyi siz yönetirsiniz.</p>
+        <ul class="bens">
+          <li class="ben" data-r style="--i:0"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><div><h4>Onaylı rozet</h4><p>Profilinize mavi onay işareti gelir; müşteri bilginin doğrudan sizden geldiğini görür.</p></div></li>
+          <li class="ben" data-r style="--i:1"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><div><h4>Doğru bilgi</h4><p>Adres, çalışma saatleri, ürünler, fiyatlar, kargo ve iade koşulları: ChatGPT'nin eski ya da yanlış bilgiyle cevap vermesinin önüne geçeriz.</p></div></li>
+          <li class="ben" data-r style="--i:2"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg></span><div><h4>Ürünleriniz cevapta</h4><p>E-ticaret yapıyorsanız fiyat ve stok bilgisi içeren ürün listenizi yükleriz; ChatGPT ürün sorularında bu bilgiyi kullanabilir.</p></div></li>
+          <li class="ben" data-r style="--i:3"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></span><div><h4>Ne kadar anıldığınızı görün</h4><p>İşletmenizin ChatGPT'de ne sıklıkla anıldığını, hangi konularda karşımıza çıktığını ve sitenize kaç tıklama geldiğini takip edersiniz.</p></div></li>
+          <li class="ben" data-r style="--i:4"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div><h4>Asistana hazır</h4><p>Yakında gelecek yapay zekâ asistanı için gereken soru-cevap, politika ve kuralları bugünden hazırlarız.</p></div></li>
+        </ul>
+        <a class="btn btn-ink" href="#paket-profil">İşletme Profili paketi · 18.000 TL + KDV →</a>
+      </div>
+      <div class="feat-art" aria-hidden="true">
+        <div class="prof" id="prof-demo">
+          <div class="prof-head"><span class="demo-av">Ö</span><span class="prof-name">Örnek Defter Co.</span><span class="demo-check prof-check"></span></div>
+          <ul class="prof-rows">
+            <li><span class="prof-k">Çalışma saatleri</span><span class="pv"><span class="ov"><s>10:00–17:00</s><em>eski</em></span><span class="nv">09:00–18:00</span></span></li>
+            <li><span class="prof-k">Kargo</span><span class="pv"><span class="ov"><s>3–5 iş günü</s><em>eski</em></span><span class="nv">1–2 iş günü</span></span></li>
+            <li><span class="prof-k">İade</span><span class="pv"><span class="ov"><s>7 gün</s><em>eski</em></span><span class="nv">14 gün</span></span></li>
+            <li><span class="prof-k">Ürünler</span><span class="pv"><span class="ov"><s>18 ürün</s><em>eski</em></span><span class="nv">24 ürün güncel</span></span></li>
+          </ul>
+        </div>
+        <p class="prof-stat"><span>Bu ay anılma: 37 · Tıklama: 12</span><span class="prof-tag">Örnek veri</span></p>
+      </div>
+    </article>
+
+    <article class="feat feat-dark" data-r aria-labelledby="h-feat2">
+      <div class="feat-text">
+        <p class="feat-lbl">ChatGPT Ads</p>
+        <h3 id="h-feat2">Müşteri karar verirken karşısında olun</h3>
+        <p class="feat-intro">Biri işinizle ilgili bir şey sorduğunda reklamınız cevabın hemen altında çıkar. Google'da arayan kişi bir link listesine bakar; ChatGPT'ye soran kişi çoğu zaman doğrudan bir öneri ister. Reklamınız tam o anda orada olur.</p>
+        <ul class="bens">
+          <li class="ben" data-r style="--i:0"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><h4>Tam karar anında</h4><p>Reklam konuşmanın bağlamına göre eşleşir: “hediye için defter” diye soran birinin karşısına kırtasiye markası çıkar.</p></div></li>
+          <li class="ben" data-r style="--i:1"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4h12l-2 4 2 4H5"/></svg></span><div><h4>Henüz boş bir alan</h4><p>ChatGPT reklamları Eylül 2026'da Türkiye'ye açıldı; rakiplerinizin çoğu henüz burada değil.</p></div></li>
+          <li class="ben" data-r style="--i:2"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><div><h4>Ölçülebilir</h4><p>Tıklama, gösterim ya da dönüşüm üzerinden çalışır; her hafta neyin işe yaradığını rakamlarla görürsünüz.</p></div></li>
+          <li class="ben" data-r style="--i:3"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></svg></span><div><h4>Kontrol sizde</h4><p>Hesap sizin adınıza açılır, bütçe doğrudan OpenAI'a ödenir; istediğiniz an durdurursunuz.</p></div></li>
+          <li class="ben" data-r style="--i:4"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><div><h4>Güvenilir görünüm</h4><p>Reklamlar “Sponsorlu” etiketiyle, cevaptan ayrı gösterilir; kullanıcı aldatılmaz, markanız güven kaybetmez.</p></div></li>
+        </ul>
+        <p class="feat-note">Minimum günlük reklam bütçesi 25 dolar; bütçe ücretimize dahil değildir.</p>
+        <a class="btn btn-lime" href="#paket-ads">ChatGPT Ads paketi · 25.000 TL + KDV →</a>
+      </div>
+      <div class="feat-art" aria-hidden="true">
+        <div class="chat-card ad-demo" id="ad-demo">
+          <div class="cc-q">Hediye için defter önerir misin?</div>
+          <div class="cc-org">
+            <span class="bar" style="--w:90%"></span>
+            <span class="bar" style="--w:74%"></span>
+            <span class="bar" style="--w:58%"></span>
+          </div>
+          <div class="ad-box"><span><span class="cc-spon">SPONSORLU ·</span> <b>Örnek Defter Co.</b></span><span class="ad-count">Tıklama +1</span></div>
+          <svg class="cur" viewBox="0 0 24 24"><path d="M5 2l14 8.5-6.2 1.6L9.6 18z"/></svg>
+        </div>
+      </div>
+    </article>
+
+    <p class="get-foot" data-r>İkisini birlikte, her ay ölçerek yürütmek isterseniz: <a href="#paket-gorunurluk">Görünürlük+</a>.</p>
+  </div>
+</section>
+
+<!-- C. Neden ChatGPT? -->
 <section class="sec cream" id="ne-degisti" aria-labelledby="h-nd">
   <div class="wrap">
-    <h2 class="kicker" id="h-nd">Ne değişti?</h2>
-    <p class="statement words" data-r>Eskiden yalnızca Google görünürlüğü yeterliydi. Artık rekabet yapay zekaya taşındı.</p>
-    <ul class="facts">
-      <li class="fact" data-r style="--i:0"><span class="fact-big"><span data-count="1.2" data-dec="1">1,2</span> milyar</span><span class="fact-small">kişi her hafta ChatGPT kullanıyor.</span></li>
-      <li class="fact" data-r style="--i:1"><span class="fact-big"><span data-count="17">17</span> Eylül 2026</span><span class="fact-small">ChatGPT reklamları Türkiye'deki işletmelere açıldı.</span></li>
-      <li class="fact" data-r style="--i:2"><span class="fact-big">Kasım 2026</span><span class="fact-small">İşletmeler ChatGPT'deki profillerini sahiplenmeye başladı (beta).</span></li>
-    </ul>
-    <p class="aside" data-r>Rakiplerinizin çoğu henüz işletme profilini sahiplenmedi. Öne geçmenin tam zamanı.</p>
+    <h2 class="kicker" id="h-nd">Neden ChatGPT?</h2>
+    <p class="statement words" data-r>Eskiden yalnızca Google görünürlüğü yeterliydi. Artık rekabet yapay zekâya taşındı.</p>
+    <div class="stats">
+      <div class="sg sg-world">
+        <h3>Dünyada</h3>
+        <ul class="st-list">
+          <li class="st" data-r style="--i:0"><span class="st-big" aria-hidden="true"><span data-count="1">1</span> milyar+</span><p class="st-txt">Her hafta 1 milyardan fazla kişi ChatGPT kullanıyor.</p><p class="st-src">OpenAI, 2026</p></li>
+          <li class="st" data-r style="--i:1"><span class="st-big" aria-hidden="true">%<span data-count="81">81</span></span><p class="st-txt">Dünyada yapay zekâ sohbet trafiğinin %81'i ChatGPT'ye gidiyor.</p><p class="st-src">Statcounter, 2025</p></li>
+          <li class="st" data-r style="--i:2"><span class="st-big" aria-hidden="true">%<span data-count="60">60</span>+</span><p class="st-txt">ABD'li tüketicilerin %60'tan fazlası günlük planlama, öğrenme ve alışverişe artık yapay zekâ platformlarında başlıyor.</p><p class="st-src">PYMNTS Intelligence, 2026</p></li>
+        </ul>
+      </div>
+      <div class="sg sg-tr">
+        <h3>Türkiye'de</h3>
+        <ul class="st-list">
+          <li class="st" data-r style="--i:0"><span class="st-big" aria-hidden="true">%<span data-count="89">89</span></span><p class="st-txt">Yapay zekâ sohbet trafiğinin %89'u ChatGPT'ye gidiyor. Gemini %7'de kalıyor.</p><p class="st-src">Statcounter, Mart 2026</p></li>
+          <li class="st" data-r style="--i:1"><span class="st-big" aria-hidden="true">%<span data-count="94.5" data-dec="1">94,5</span></span><p class="st-txt">Yapay zekâdan sitelere gelen trafiğin %94,5'i ChatGPT'den geliyor. Bu, dünyadaki en yüksek oran.</p><p class="st-src">We Are Social &amp; Meltwater, Digital 2026</p></li>
+          <li class="st" data-r style="--i:2"><span class="st-big" aria-hidden="true"><span data-count="17">17</span> Eylül</span><p class="st-txt">ChatGPT reklamları 17 Eylül 2026'da Türkiye'deki işletmelere açıldı.</p><p class="st-src">OpenAI</p></li>
+        </ul>
+      </div>
+    </div>
+    <p class="concl" data-r>Türkiye'de yapay zekâda görünmek, <mark>pratikte ChatGPT'de görünmek demek.</mark></p>
+    <p class="srcs" data-r>Kaynaklar: <a href="https://gs.statcounter.com/ai-chatbot-market-share/all/turkey" target="_blank" rel="noopener">Statcounter</a> · <a href="https://tr.euronews.com/2026/01/04/turkiye-chatgpt-trafiginde-yuzde-9449luk-oranla-dunya-birincisi" target="_blank" rel="noopener">We Are Social &amp; Meltwater</a> · <a href="https://www.pymnts.com/artificial-intelligence/2026/chatgpt-approaches-1-billion-weekly-active-user-milestone/" target="_blank" rel="noopener">PYMNTS</a> · <a href="https://openai.com/business/businesses-in-chatgpt/" target="_blank" rel="noopener">OpenAI</a></p>
   </div>
 </section>
 
@@ -263,8 +344,9 @@
     <h2 class="h2" id="h-paket" data-r>Lansman paketlerimiz</h2>
     <p class="body-l" data-r>Yeni bir kanal, yeni fiyatlar. Lansman fiyatları sınırlı süre geçerlidir.</p>
     <div class="pk-grid">
-      <article class="pk" data-r style="--i:0" aria-labelledby="pk1">
+      <article class="pk" id="paket-profil" data-r style="--i:0" aria-labelledby="pk1">
         <h3 id="pk1">İşletme Profili</h3>
+        <p class="pk-out">Sonuç: ChatGPT sizi doğru anlatır.</p>
         <p class="pk-period">Tek seferlik</p>
         <p class="pk-price"><span class="old"><span class="sr">Eski fiyat: </span><s>24.000 TL</s></span> <span class="new"><span class="sr">Lansman fiyatı: </span>18.000 TL <small>+ KDV</small></span></p>
         <p class="pk-desc">ChatGPT'deki profilinizi sahiplenip işletmenizi ve ürünlerinizi doğru anlatıyoruz. Yakında gelecek yapay zekâ asistanı özelliğine de hazırlıyoruz.</p>
@@ -278,9 +360,10 @@
         </ul>
         <p class="pk-foot">Reklam bütçesi gerekmez.</p>
       </article>
-      <article class="pk pk-dark" data-r style="--i:1" aria-labelledby="pk2">
+      <article class="pk pk-dark" id="paket-ads" data-r style="--i:1" aria-labelledby="pk2">
         <p class="pk-tag">Kanalı test edin</p>
         <h3 id="pk2">ChatGPT Ads</h3>
+        <p class="pk-out">Sonuç: Karar anındaki müşterinin karşısına çıkarsınız.</p>
         <p class="pk-period">30 gün</p>
         <p class="pk-price"><span class="old"><span class="sr">Eski fiyat: </span><s>32.000 TL</s></span> <span class="new"><span class="sr">Lansman fiyatı: </span>25.000 TL <small>+ KDV</small></span></p>
         <p class="pk-desc">30 günlük test kampanyası: kurulum, reklam metinleri, dönüşüm takibi, haftalık optimizasyon ve rapor.</p>
@@ -295,8 +378,9 @@
         <p class="pk-foot">Reklam bütçesi ayrıdır, doğrudan OpenAI'a ödenir.</p>
         <p class="pk-foot">30 günün sonunda aylık reklam yönetimiyle devam edebilirsiniz.</p>
       </article>
-      <article class="pk" data-r style="--i:2" aria-labelledby="pk3">
+      <article class="pk" id="paket-gorunurluk" data-r style="--i:2" aria-labelledby="pk3">
         <h3 id="pk3">Görünürlük+</h3>
+        <p class="pk-out">Sonuç: Görünürlüğünüz her ay ölçülür ve beslenir.</p>
         <p class="pk-period">Aylık · en az 6 ay</p>
         <p class="pk-price"><span class="old"><span class="sr">Eski fiyat: </span><s>45.000 TL</s></span> <span class="new"><span class="sr">Lansman fiyatı: </span>35.000 TL'den <small>+ KDV</small></span></p>
         <p class="pk-desc">Sitenizi yapay zekâya hazırlıyor, her ay yeni içerikle besliyor ve ChatGPT'de kaç kez anıldığınızı ölçüyoruz. Reklam bütçesi gerekmez.</p>

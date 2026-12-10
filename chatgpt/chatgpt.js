@@ -93,6 +93,46 @@
     } else { later(cycle, 900); }
   }
 
+
+  /* ---------- B2: profile card fixes itself; ad demo loop ---------- */
+  var prof = d.getElementById('prof-demo');
+  if (prof && motion && hasIO) {
+    prof.classList.add('js');
+    var prow = $('li', prof);
+    var ioP = new IntersectionObserver(function (e) {
+      if (!e[0].isIntersecting) return; ioP.disconnect();
+      setTimeout(function () { prof.classList.add('checked'); }, 350);
+      prow.forEach(function (r, i) { setTimeout(function () { r.classList.add('show'); }, 650 + i * 220); });
+      prow.forEach(function (r, i) { setTimeout(function () { r.classList.add('fixed'); }, 2100 + i * 350); });
+    }, { threshold: 0.35 });
+    ioP.observe(prof);
+  }
+  var adc = d.getElementById('ad-demo');
+  if (adc && motion && hasIO) {
+    adc.classList.add('js');
+    var adT = [], adVis = false;
+    var adRun = function () {
+      adT.forEach(clearTimeout); adT = [];
+      if (!adVis) return;
+      adc.classList.remove('st-ans', 'st-ad', 'st-cur', 'st-click');
+      [['st-ans', 450], ['st-ad', 1300], ['st-cur', 2100], ['st-click', 3100]].forEach(function (s) { adT.push(setTimeout(function () { adc.classList.add(s[0]); }, s[1])); });
+      adT.push(setTimeout(adRun, 6000));
+    };
+    new IntersectionObserver(function (e) { var v = e[0].isIntersecting; if (v !== adVis) { adVis = v; adRun(); } }, { threshold: 0.3 }).observe(adc);
+  }
+
+  /* ---------- Package links: flash the card that was jumped to ---------- */
+  $('a[href^="#paket-"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var card = d.getElementById(a.getAttribute('href').slice(1)); if (!card) return;
+      if (!card.classList.contains('in')) { card.style.transition = 'none'; card.classList.add('in'); void card.offsetWidth; card.style.transition = ''; }
+      setTimeout(function () {
+        card.classList.remove('flash'); void card.offsetWidth; card.classList.add('flash');
+        clearTimeout(card._f); card._f = setTimeout(function () { card.classList.remove('flash'); }, 1800);
+      }, motion ? 650 : 0);
+    });
+  });
+
   /* ---------- D: sticky card highlight ---------- */
   var sticky = d.getElementById('sticky-card');
   if (sticky && hasIO) {
