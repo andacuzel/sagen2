@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Örnek: İhracat Kurulumu | saGen2</title>
+<meta name="theme-color" content="#2440FF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261211a">
+<link rel="stylesheet" href="/ihracat/ihracat.css?v=20261211c">
+<link rel="stylesheet" href="/ihracat/demo.css?v=20261212a">
+</head>
+<body class="cream">
+
+<header class="cg-hdr">
+  <a class="logo" href="/" aria-label="saGen2 ana sayfa">sa<b>G</b>en<b>2</b></a>
+  <a class="btn btn-lime btn-sm" href="https://calendar.app.google/d4jYqg6jtDRkWPzV8" target="_blank" rel="noopener">Görüşme ayarlayın</a>
+</header>
+<div class="dm-strip" role="note">DEMO · Temsilî veriler, hayali firma</div>
+
+<main>
+<section class="dm-head" aria-labelledby="h1">
+  <div class="wrap">
+    <a class="dm-back" href="/ihracat/">← İhracat paketlerine dön</a>
+    <h1 class="dm-title" id="h1">Örnek: İhracat Kurulumu</h1>
+    <p class="dm-lead">Kurulum 4–6 hafta sürer. Bu sayfa, Örnek Gıda A.Ş. için yapılan işin parçalarını ve her birinin ne işe yaradığını gösteriyor.</p>
+    <div class="dm-card"><h2>Örnek Gıda A.Ş.</h2><ul class="dm-meta"><li><b>Tahin ve helva</b></li><li>Mersin</li><li>Hedef pazarlar: Almanya, BAE, Suudi Arabistan, Hollanda</li><li>Süre: 4–6 hafta</li></ul></div>
+    <nav aria-label="Sayfa içeriği"><ol class="dm-toc">
+<li><a href="#teslimat">Teslimat</a></li>
+<li><a href="#erisim">Erişim</a></li>
+<li><a href="#urun-sayfasi">Ürün sayfası</a></li>
+<li><a href="#isaretleme">İşaretleme</a></li>
+<li><a href="#diller">Diller</a></li>
+<li><a href="#sss">Alıcı SSS</a></li>
+<li><a href="#rehberler">Rehberler</a></li>
+<li><a href="#takvim">Takvim</a></li>
+    </ol></nav>
+  </div>
+</section>
+<section class="dm-sec" id="teslimat" aria-labelledby="h-teslimat">
+  <div class="wrap">
+    <h2 id="h-teslimat">Teslimat listesi</h2>
+    <p class="dm-intro">Kurulum sonunda teslim edilen her şey.</p>
+    <div class="dm-pair"><div class="dm-tech"><ul class="dm-ok two"><li>Yapay zekâ erişim ayarı</li><li>8 İngilizce ürün/kategori sayfası</li><li>4 Arapça alıcı sayfası</li><li>Alıcı SSS sayfası (EN + AR)</li><li>Sertifikaların yazılı hâle getirilmesi</li><li>Ürün bilgisi işaretlemesi (tüm ürün sayfaları)</li><li>llms.txt</li><li>Dil yönlendirmeleri</li><li>5 rehber profili</li><li>Web firmasına teslim dosyası</li></ul></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Her madde, analizde bulunan bir eksiği kapatıyor. Hiçbiri sitenizin görünümünü bozmaz. Çoğu, alıcının ve yapay zekânın aradığı bilgiyi doğru yere koymakla ilgili.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="erisim" aria-labelledby="h-erisim">
+  <div class="wrap">
+    <h2 id="h-erisim">Kapıyı açtık</h2>
+    <p class="dm-intro">Sitenin yapay zekâ asistanlarına erişim izni veren dosyası, kurulumdan önce ve sonra.</p>
+    <div class="dm-pair"><div class="dm-tech"><div class="dm-ba"><figure class="dm-code"><figcaption>Önce · robots.txt</figcaption><pre><code>User-agent: GPTBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /</code></pre></figure><figure class="dm-code"><figcaption>Sonra · robots.txt</figcaption><pre><code>User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://ornekgida.example/sitemap.xml</code></pre></figure></div></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Artık tüm yapay zekâ asistanları ürün sayfalarınızı okuyabiliyor. Yönetim paneli gibi özel alanlar yine kapalı.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="urun-sayfasi" aria-labelledby="h-urun-sayfasi">
+  <div class="wrap">
+    <h2 id="h-urun-sayfasi">Alıcının gördüğü ürün sayfası</h2>
+    <p class="dm-intro">Yabancı alıcı için İngilizce hazırlanan bir ürün sayfası; numaralar neyin neden orada olduğunu gösteriyor.</p>
+    <div class="dm-pair"><div class="dm-tech"><p class="dm-cap">Yabancı alıcı için hazırlanan örnek sayfa</p>
+<div class="dm-mockgrid">
+ <div class="dm-mock" lang="en"><div class="dm-mock-bar">ornekgida.example/en/tahini-private-label</div><div class="dm-mock-in">
+  <h3>Tahini — 100% Hulled Sesame | Private Label Available</h3>
+  <p>Stone-ground tahini made from hulled sesame at our BRC and IFS certified facility in Mersin, Türkiye. Supplied in retail jars and food-service buckets to importers in Europe and the Gulf.</p>
+  <table class="dm-spec"><tr><th scope="row">Minimum order<span class="mk" aria-hidden="true">1</span></th><td>1 pallet (960 jars, 300 g)</td></tr><tr><th scope="row">Private label<span class="mk" aria-hidden="true">3</span></th><td>Yes, from 5,000 units</td></tr><tr><th scope="row">Packaging</th><td>300 g / 600 g glass jars; 10 kg / 18 kg buckets</td></tr><tr><th scope="row">Shelf life</th><td>24 months</td></tr><tr><th scope="row">Certifications<span class="mk" aria-hidden="true">2</span></th><td>BRC Food, IFS Food, Halal, Kosher</td></tr><tr><th scope="row">Delivery terms<span class="mk" aria-hidden="true">4</span></th><td>EXW, FOB Mersin, CIF</td></tr><tr><th scope="row">Lead time</th><td>3–4 weeks</td></tr></table></div></div>
+ <ol class="dm-notes">
+  <li><span class="mk" aria-hidden="true">1</span>Alıcının ilk sorduğu bilgiler en üstte</li>
+  <li><span class="mk" aria-hidden="true">2</span>Sertifikalar artık yazılı, yapay zekâ okuyabiliyor</li>
+  <li><span class="mk" aria-hidden="true">3</span>Fason üretim açıkça belirtildi</li>
+  <li><span class="mk" aria-hidden="true">4</span>Teslim şartları ithalatçının kullandığı terimlerle</li>
+ </ol>
+</div></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Alıcı bu sayfaya geldiğinde e-posta atmadan karar vermeye yetecek bilgiyi buluyor. Yapay zekâ da &#x27;fason tahin üreticisi&#x27; soran birine bu sayfayı gösterebiliyor.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="isaretleme" aria-labelledby="h-isaretleme">
+  <div class="wrap">
+    <h2 id="h-isaretleme">Görünmeyen ama okunan bilgi</h2>
+    <p class="dm-intro">Sayfanın kodunda duran, makinelerin okuduğu ürün kartı.</p>
+    <div class="dm-pair"><div class="dm-tech"><figure class="dm-code"><figcaption>Ürün bilgisi işaretlemesi (JSON-LD), kısaltılmış</figcaption><pre><code>{
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;name&quot;: &quot;Tahini — 100% Hulled Sesame&quot;,
+  &quot;brand&quot;: &quot;Örnek Gıda&quot;,
+  &quot;countryOfOrigin&quot;: &quot;TR&quot;,
+  &quot;hasCertification&quot;: [&quot;BRC Food&quot;, &quot;IFS Food&quot;, &quot;Halal&quot;, &quot;Kosher&quot;],
+  &quot;offers&quot;: { &quot;eligibleQuantity&quot;: &quot;1 pallet minimum&quot; }
+}</code></pre></figure></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Ziyaretçi bunu görmez. Google ve yapay zekâ ise ürünün ne olduğunu, nereden geldiğini ve hangi belgelere sahip olduğunu tahmin etmeden, doğrudan buradan okur.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="diller" aria-labelledby="h-diller">
+  <div class="wrap">
+    <h2 id="h-diller">Dil yapısı</h2>
+    <p class="dm-intro">Her dilin sitede nerede durduğu.</p>
+    <div class="dm-pair"><div class="dm-tech"><ul class="dm-lang" style="list-style:none;margin:0;padding:0"><li><code>ornekgida.example/en/</code><span class="arrow">→</span><span>İngilizce</span></li><li><code>ornekgida.example/ar/</code><span class="arrow">→</span><span>Arapça (sağdan sola)</span></li><li><code>ornekgida.example/de/</code><span class="arrow">→</span><span class="plan">planlanan (Aylık pakette)</span></li></ul></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Her dil ayrı bir adreste durur ve arama motorlarına hangi sayfanın hangi pazar için olduğu söylenir. Körfez&#x27;deki alıcı Arapça sayfaya, Hollanda&#x27;daki alıcı İngilizce sayfaya yönlenir.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="sss" aria-labelledby="h-sss">
+  <div class="wrap">
+    <h2 id="h-sss">Alıcının sık sorduğu sorular</h2>
+    <p class="dm-intro">Alıcı SSS sayfasından üç örnek; her sorunun altında Türkçe anlamı.</p>
+    <div class="dm-pair"><div class="dm-tech"><div class="dm-faq"><div><h3 lang="en">Can you produce under our own brand?</h3><small>Kendi markamızla üretebilir misiniz?</small><p lang="en">Yes. Private label production starts from 5,000 units with your artwork and our certified recipes.</p></div><div><h3 lang="en">What is your minimum order for a mixed container?</h3><small>Karışık konteyner için minimum sipariş nedir?</small><p lang="en">Mixed 20&#x27; containers are possible from 6 pallets across tahini and halva products.</p></div><div><h3 lang="en">Do you ship to the GCC with Halal documentation?</h3><small>Körfez ülkelerine Helal belgeli sevkiyat yapıyor musunuz?</small><p lang="en">Yes. Every shipment to the GCC includes Halal certificates and Arabic labelling.</p></div></div></div><aside class="dm-why"><span class="dm-q" aria-hidden="true">?</span><div><p class="dm-why-h">Bu ne işe yarar?</p><p>Bu sorular yapay zekâya en çok sorulan sorularla birebir eşleşiyor. Cevabı sitenizde olan firma, cevapta da yer alıyor.</p></div></aside></div>
+  </div>
+</section>
+<section class="dm-sec" id="rehberler" aria-labelledby="h-rehberler">
+  <div class="wrap">
+    <h2 id="h-rehberler">Sektör rehberleri</h2>
+    <p class="dm-intro">Profil açılan ya da güncellenen tedarikçi rehberleri.</p>
+    <div class="dm-tw" role="region" aria-label="Sektör rehberleri" tabindex="0"><table class="dm-t"><thead><tr><th scope="col">Rehber</th><th scope="col" class="c">Durum</th><th scope="col" class="c">Neden önemli</th></tr></thead><tbody><tr><td><b>Europages</b></td><td>Açıldı</td><td>Avrupalı alıcıların en çok kullandığı tedarikçi rehberi</td></tr><tr><td><b>Kompass</b></td><td>Güncellendi</td><td>Yapay zekânın sık kaynak gösterdiği firma veritabanı</td></tr><tr><td><b>Tridge</b></td><td>Açıldı</td><td>Tarım ve gıda ticaretine özel platform</td></tr><tr><td><b>Made-in-Turkey</b></td><td>Açıldı</td><td>Türk üreticileri arayan alıcılar için</td></tr><tr><td><b>Google İşletme Profili (EN)</b></td><td>Güncellendi</td><td>Google aramalarında ve haritalarda görünürlük</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="dm-sec" id="takvim" aria-labelledby="h-takvim">
+  <div class="wrap">
+    <h2 id="h-takvim">Haftalık takvim</h2>
+    <p class="dm-intro">Altı haftalık kurulumun hangi hafta ne yapıldığı.</p>
+    <ol class="dm-time"><li><b>1. hafta</b>Erişim ayarı + içerik toplantısı</li><li><b>2–3. hafta</b>İngilizce sayfalar ve SSS</li><li><b>3–4. hafta</b>Arapça sayfalar</li><li><b>4. hafta</b>Sertifikalar ve ürün işaretlemesi</li><li><b>5. hafta</b>Rehber profilleri</li><li><b>6. hafta</b>Kontrol ölçümü ve teslim</li></ol><p class="dm-line">Sitenizi başka bir firma yönetiyorsa tüm içerikleri ve teknik talimatları onlara hazır teslim ediyoruz.</p>
+  </div>
+</section>
+<section class="dm-sec dm-bottom"><div class="wrap"><a class="dm-back" href="/ihracat/">← İhracat paketlerine dön</a></div></section>
+
+<!-- Final CTA -->
+<section class="final" aria-labelledby="h-son">
+  <div class="wrap">
+    <h2 id="h-son" class="final-h">Alıcınız ne sorarsa sorsun, cevapta siz olun.</h2>
+    <p class="final-sub">WorldFood İstanbul 2026 katılımcılarına özel fiyatlar 15 Ocak 2027'ye kadar geçerli.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lime btn-xl" href="https://calendar.app.google/d4jYqg6jtDRkWPzV8" target="_blank" rel="noopener">Görüşme ayarlayın</a>
+      <a class="btn ih-btn-line btn-xl" href="https://wa.me/905349144392" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="final-alt"><a href="mailto:andac@sagen2.com">andac@sagen2.com</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-brand"><a class="logo" href="/" aria-label="saGen2 ana sayfa">sa<b>G</b>en<b>2</b></a> <span class="slogan">Konuşmanın başka bir yolu</span></p>
+      <ul class="foot-links">
+        <li><a href="/">sagen2.com</a></li>
+        <li><a href="https://www.instagram.com/sagen2agency/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:andac@sagen2.com">andac@sagen2.com</a></li>
+      </ul>
+    </div>
+    <div class="foot-small">
+      <p>saGen2'nin WorldFood İstanbul veya ICA Events ile resmi bir bağlantısı yoktur.</p>
+      <p>Bu sayfa çerez kullanmaz ve ziyaretçi verisi toplamaz.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
