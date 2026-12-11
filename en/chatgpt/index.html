@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261210b">
+<link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261211a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,6 +56,8 @@
         {
           "@type": "Offer",
           "name": "Business Profile",
+          "price": 595,
+          "priceCurrency": "GBP",
           "url": "https://sagen2.com/en/chatgpt/#packages",
           "seller": { "@id": "https://sagen2.com/#org" },
           "itemOffered": {
@@ -70,6 +72,8 @@
         {
           "@type": "Offer",
           "name": "ChatGPT Ads",
+          "price": 850,
+          "priceCurrency": "GBP",
           "url": "https://sagen2.com/en/chatgpt/#packages",
           "seller": { "@id": "https://sagen2.com/#org" },
           "itemOffered": {
@@ -84,6 +88,9 @@
         {
           "@type": "Offer",
           "name": "Visibility+",
+          "price": 1150,
+          "priceCurrency": "GBP",
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": 1150, "minPrice": 1150, "priceCurrency": "GBP", "unitText": "month", "description": "From £1,150 a month, six-month minimum." },
           "url": "https://sagen2.com/en/chatgpt/#packages",
           "seller": { "@id": "https://sagen2.com/#org" },
           "itemOffered": {
@@ -199,7 +206,7 @@
           <li class="ben" data-r style="--i:3"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></span><div><h4>See how often you come up</h4><p>Track how often ChatGPT mentions your business, which topics you come up in and how many clicks reach your website.</p></div></li>
           <li class="ben" data-r style="--i:4"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div><h4>Ready for the assistant</h4><p>We prepare the questions and answers, policies and rules the upcoming AI assistant will need. Starting now.</p></div></li>
         </ul>
-        <a class="btn btn-ink" href="#paket-profil">See the Business Profile package →</a>
+        <a class="btn btn-ink" href="#paket-profil">Business Profile package · £595 →</a>
       </div>
       <div class="feat-art" aria-hidden="true">
         <div class="prof" id="prof-demo">
@@ -228,7 +235,7 @@
           <li class="ben" data-r style="--i:4"><span class="ben-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><div><h4>Above board</h4><p>Ads are labelled ‘Sponsored’ and kept apart from the answer. Nobody’s misled, and your brand keeps its good name.</p></div></li>
         </ul>
         <p class="feat-note">OpenAI’s minimum ad budget for accounts billed in pounds is £15 a day. Ad spend isn’t included in our fee.</p>
-        <a class="btn btn-lime" href="#paket-ads">See the ChatGPT Ads package →</a>
+        <a class="btn btn-lime" href="#paket-ads">ChatGPT Ads package · £850 →</a>
       </div>
       <div class="feat-art" aria-hidden="true">
         <div class="chat-card ad-demo" id="ad-demo">
@@ -335,12 +342,14 @@
 <section class="sec cream" id="paketler" aria-labelledby="h-paket">
   <div class="wrap">
     <h2 class="h2" id="h-paket" data-r>Our packages</h2>
-    <p class="body-l" data-r>A new channel, three ways in. We’ll talk prices on the call.</p>
+    <p class="body-l" data-r>A new channel, new prices. Launch prices are for a limited time.</p>
     <div class="pk-grid">
       <article class="pk" id="paket-profil" data-r style="--i:0" aria-labelledby="pk1">
         <h3 id="pk1">Business Profile</h3>
         <p class="pk-out">The result: ChatGPT gets you right.</p>
         <p class="pk-period">One-off</p>
+        <p class="pk-period pk-plabel">Launch price</p>
+        <p class="pk-price"><span class="new">£595</span></p>
         <p class="pk-desc">We claim your profile in ChatGPT and make sure it describes your business and products correctly. We also get you ready for the upcoming AI assistant.</p>
         <ul class="checks">
           <li>Help claiming and verifying your profile</li>
@@ -357,6 +366,8 @@
         <h3 id="pk2">ChatGPT Ads</h3>
         <p class="pk-out">The result: you’re in front of customers as they decide.</p>
         <p class="pk-period">30 days</p>
+        <p class="pk-period pk-plabel">Launch price</p>
+        <p class="pk-price"><span class="new">£850</span></p>
         <p class="pk-desc">A 30-day test campaign: set-up, ad copy, conversion tracking, weekly optimisation and reporting.</p>
         <ul class="checks">
           <li>Guidance setting up your ad account (opened in your name)</li>
@@ -373,6 +384,8 @@
         <h3 id="pk3">Visibility+</h3>
         <p class="pk-out">The result: we measure your visibility and build on it every month.</p>
         <p class="pk-period">Monthly · six-month minimum</p>
+        <p class="pk-period pk-plabel">Launch price</p>
+        <p class="pk-price"><span class="new"><small>From </small>£1,150<small> a month</small></span></p>
         <p class="pk-desc">We get your website ready for AI, feed it fresh content every month and measure how often ChatGPT mentions you. No ad budget needed.</p>
         <ul class="checks">
           <li>Technical site analysis with Citehound and a fix plan to start</li>
