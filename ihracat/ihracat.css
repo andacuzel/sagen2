@@ -80,6 +80,9 @@
 .ih-probs p { margin: 0; font-size: 17px; line-height: 1.45; }
 
 .ih-pk-grid { margin-top: 18px; }
+.ih-pk-grid .pk-price { margin-bottom: .3em; }
+.ih-tl { margin: 0 0 1.1em; font-size: 15px; font-weight: 600; color: var(--muted); }
+.pk-dark .ih-tl { color: #CFCAC1; }
 .ih-vat { margin-top: 28px; }
 .ih-h2-wide { max-width: 24ch; }
 .ih-why { max-width: 70ch; font-size: clamp(18px, .4vw + 16px, 21px); gap: 14px; }
