@@ -12,7 +12,7 @@
 <link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/chatgpt/chatgpt.css?v=20261211a">
-<link rel="stylesheet" href="/ihracat/ihracat.css?v=20261211a">
+<link rel="stylesheet" href="/ihracat/ihracat.css?v=20261211b">
 </head>
 <body>
 
@@ -25,7 +25,8 @@
 
 <!-- Hero -->
 <section class="hero ih-hero" aria-labelledby="h1">
-  <div class="wrap">
+  <div class="wrap ih-hero-grid">
+    <div class="ih-hero-copy">
     <p class="pill-kicker">İhracatçı gıda üreticileri için</p>
     <h1 id="h1">Yabancı alıcı tedarikçisini artık yapay zekâya soruyor. <span class="l2">Cevapta siz var mısınız?</span></h1>
     <p class="lead">Almanya'daki bir distribütör ya da Körfez'deki bir ithalatçı, ilk listesini çoğu zaman ChatGPT'ye, Gemini'ye ya da Google'a sorarak çıkarıyor. O listede yoksanız masaya hiç çağrılmıyorsunuz. Gıda ihracatçılarının bu cevaplarda yer almasını sağlıyoruz.</p>
@@ -33,6 +34,23 @@
       <a class="btn btn-lime" href="https://calendar.app.google/d4jYqg6jtDRkWPzV8" target="_blank" rel="noopener">15 dakikalık görüşme ayarlayın</a>
       <a class="btn ih-btn-line" href="https://wa.me/905349144392" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
     </div>
+    </div>
+    <figure class="ih-chatfig">
+      <p class="sr">Yapay zekâ asistanına sorulan bir alıcı sorusunun cevabında firmanız yer almıyor.</p>
+      <div class="ih-chat" id="ih-chat" aria-hidden="true">
+        <div class="ih-chat-bar"><span class="ih-chat-dot"></span>Yapay zekâ asistanı</div>
+        <div class="ih-chat-body">
+          <div class="ih-q"><p class="ih-q-text" id="ih-q" dir="ltr">Turkish tahini manufacturer for private label export</p></div>
+          <p class="ih-q-tr" id="ih-tr">Fason üretim yapan ihracatçı Türk tahin üreticisi</p>
+          <div class="ih-typing" id="ih-typing"><span>yazıyor</span><i></i><i></i><i></i></div>
+          <div class="ih-a" id="ih-a">
+            <ol class="ih-list" id="ih-list"><li>Tedarikçi A · Türkiye</li><li>Tedarikçi B · Yunanistan</li><li>Tedarikçi C · Türkiye</li><li>Tedarikçi D · İsrail</li></ol>
+            <p class="ih-miss" id="ih-miss">Sizin firmanız: listede yok</p>
+          </div>
+        </div>
+      </div>
+      <figcaption class="ih-cap">Temsilî örnektir; firma adları hayalidir.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -40,19 +58,17 @@
 <section class="sec cream" aria-labelledby="h-nd">
   <div class="wrap">
     <p class="kicker">Ne değişti</p>
-    <h2 class="h2" id="h-nd">Kısa liste artık ilk telefondan önce hazır.</h2>
+    <h2 class="h2" id="h-nd">Tedarikçi listesi artık ilk telefondan önce hazır.</h2>
     <ul class="ih-cards">
       <li class="ih-card"><span class="ih-big">%94</span><p>İş alıcılarının satın alma sürecinde yapay zekâ kullanma oranı.</p><a class="ih-src" href="https://www.forrester.com/blogs/b2b_buyers_make_zero_click_buying_number_one/?eblogid=261052" target="_blank" rel="noopener">Forrester</a></li>
       <li class="ih-card"><span class="ih-big">2 kat</span><p>Yapay zekâyı en önemli bilgi kaynağı sayan alıcı sayısındaki artış.</p><a class="ih-src" href="https://www.forrester.com/blogs/b2b_buyers_make_zero_click_buying_number_one/?eblogid=261052" target="_blank" rel="noopener">Forrester</a></li>
       <li class="ih-card"><span class="ih-big">3'te 2</span><p>Tedarikçi araştırırken yapay zekâyı arama motorları kadar ya da daha çok kullanan alıcılar.</p><a class="ih-src" href="https://www.digitalcommerce360.com/2026/01/05/ai-reshapes-b2b-buying-rfps/" target="_blank" rel="noopener">Responsive</a></li>
-      <li class="ih-card"><span class="ih-big">%38</span><p>Tedarikçileri elemek ve kısa liste yapmak için yapay zekâ kullanan alıcılar.</p><a class="ih-src" href="https://www.emarketer.com/content/ai-competes-with-search-b2b-buying-reshaping-vendor-discovery-funnel" target="_blank" rel="noopener">Responsive / eMarketer</a></li>
+      <li class="ih-card"><span class="ih-big">%38</span><p>Tedarikçi listesini daraltmak için yapay zekâ kullanan alıcılar.</p><a class="ih-src" href="https://www.emarketer.com/content/ai-competes-with-search-b2b-buying-reshaping-vendor-discovery-funnel" target="_blank" rel="noopener">Responsive / eMarketer</a></li>
     </ul>
     <div class="ih-strip">
-      <p>Alıcıların çoğu, yapay zekâdan öğrendiği bir bilgi yüzünden bir tedarikçiyi kısa listeden çıkardığını söylüyor.</p>
+      <p>Alıcıların çoğu, yapay zekâdan öğrendiği bir bilgi yüzünden bir tedarikçiyi tedarikçi listesinden çıkardığını söylüyor.</p>
       <a class="ih-src" href="https://www.marketingprofs.com/articles/2024/56001/using-ai-to-localize-your-global-marketing" target="_blank" rel="noopener">AI Revenue Institute, 521 satın almacı, Haziran 2026</a>
     </div>
-    <p class="ih-close">Fuar tanışmayı sağlar. Fuardan sonra alıcı sizi internette arar.</p>
-    <p class="ih-small">Hollanda'nın ihracat destek ajansı CBI da gıda ihracatçılarına aynı şeyi söylüyor: fuarda tanıştığınız alıcının sizi internette de bulabilmesi en az fuar kadar önemli. <a href="https://www.cbi.eu/market-information/grains-pulses-oilseeds/finding-buyers" target="_blank" rel="noopener">Kaynak</a></p>
   </div>
 </section>
 
@@ -209,6 +225,48 @@
     </div>
   </div>
 </footer>
+
+<script>
+/* Hero search animation: no libraries, no storage, no network. Static final state of scenario 1 without JS or with reduced motion. */
+(function () {
+  var d = document, chat = d.getElementById('ih-chat');
+  if (!chat || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var S = [
+    { q: 'Turkish tahini manufacturer for private label export', dir: 'ltr', tr: 'Fason üretim yapan ihracatçı Türk tahin üreticisi',
+      l: ['Tedarikçi A · Türkiye', 'Tedarikçi B · Yunanistan', 'Tedarikçi C · Türkiye', 'Tedarikçi D · İsrail'] },
+    { q: 'Türkischer Hersteller von Haselnusscreme für Eigenmarken', dir: 'ltr', tr: 'Özel markaya üretim yapan Türk fındık kreması üreticisi',
+      l: ['Tedarikçi E · İtalya', 'Tedarikçi F · Türkiye', 'Tedarikçi G · Polonya', 'Tedarikçi H · Türkiye'] },
+    { q: 'مصنع حلاوة طحينية تركي للتصدير', dir: 'rtl', tr: 'İhracat yapan Türk helva üreticisi',
+      l: ['Tedarikçi J · Türkiye', 'Tedarikçi K · Lübnan', 'Tedarikçi L · Mısır', 'Tedarikçi M · Türkiye'] }
+  ];
+  var q = d.getElementById('ih-q'), tr = d.getElementById('ih-tr'), ty = d.getElementById('ih-typing'),
+      a = d.getElementById('ih-a'), list = d.getElementById('ih-list'), miss = d.getElementById('ih-miss');
+  function wait(ms) {
+    return new Promise(function (r) { setTimeout(r, ms); }).then(function hold() {
+      if (!d.hidden) return;
+      return new Promise(function (r) { d.addEventListener('visibilitychange', r, { once: true }); }).then(hold);
+    });
+  }
+  chat.classList.add('js');
+  async function play(s) {
+    chat.className = 'ih-chat js';
+    q.textContent = ''; q.dir = s.dir; q.classList.toggle('ih-ar', s.dir === 'rtl');
+    tr.textContent = s.tr; list.innerHTML = '';
+    s.l.forEach(function (t) { var li = d.createElement('li'); li.textContent = t; list.appendChild(li); });
+    await wait(300);
+    chat.classList.add('s-q');
+    for (var i = 1; i <= s.q.length; i++) { q.textContent = s.q.slice(0, i); await wait(42); }
+    await wait(250); chat.classList.add('s-tr');
+    await wait(500); chat.classList.add('s-typing');
+    await wait(1300); chat.classList.remove('s-typing'); chat.classList.add('s-a');
+    var items = list.children;
+    for (var k = 0; k < items.length; k++) { await wait(350); items[k].classList.add('on'); }
+    await wait(450); chat.classList.add('s-miss');
+    await wait(2500);
+  }
+  (async function loop() { for (var n = 0; ; n = (n + 1) % S.length) await play(S[n]); })();
+})();
+</script>
 
 </body>
 </html>

@@ -6,6 +6,53 @@
 .ih-hero h1 { font-size: clamp(34px, 5.6vw, 84px); line-height: .98; max-width: 19ch; }
 .ih-hero h1 .l2 { display: block; color: var(--lime); margin-top: .12em; }
 .ih-hero .lead { max-width: 44ch; }
+.ih-hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; }
+.ih-hero-copy { min-width: 0; }
+
+/* Hero chat window (generic, saGen2 colours) */
+.ih-chatfig { margin: 0; min-width: 0; }
+.ih-chat { background: var(--white); color: var(--ink); border: 3px solid var(--ink); border-radius: 22px; box-shadow: 10px 10px 0 var(--ink); overflow: hidden; }
+.ih-chat-bar { display: flex; align-items: center; gap: 10px; padding: 12px 18px; background: var(--ink); color: var(--white); font-family: var(--fh); font-size: 15px; letter-spacing: -0.01em; }
+.ih-chat-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lime); flex: none; }
+.ih-chat-body { height: 410px; padding: 18px; display: flex; flex-direction: column; overflow: hidden; }
+.ih-q { align-self: flex-end; max-width: 88%; background: var(--blue); color: var(--white); border-radius: 18px 18px 4px 18px; padding: 11px 15px; min-height: 46px; }
+.ih-q-text { margin: 0; font-weight: 600; font-size: 16px; line-height: 1.4; }
+.ih-q-text.ih-ar { font-family: var(--fb), "Geeza Pro", "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, "Segoe UI", sans-serif; font-size: 18px; }
+.ih-q-tr { align-self: flex-end; text-align: right; max-width: 88%; margin: 6px 2px 14px; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.ih-typing { display: none; align-self: flex-start; align-items: center; gap: 5px; background: var(--cream); border-radius: 18px 18px 18px 4px; padding: 10px 14px; font-size: 13px; color: var(--muted); }
+.ih-typing span { margin-right: 4px; }
+.ih-typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: ihdot 1s infinite; }
+.ih-typing i:nth-of-type(2) { animation-delay: .15s; } .ih-typing i:nth-of-type(3) { animation-delay: .3s; }
+@keyframes ihdot { 0%, 60%, 100% { opacity: .25; transform: none; } 30% { opacity: 1; transform: translateY(-3px); } }
+.ih-a { align-self: flex-start; width: 92%; background: var(--cream); border-radius: 18px 18px 18px 4px; padding: 14px 16px; }
+.ih-list { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; font-weight: 600; font-size: 16px; line-height: 1.35; }
+.ih-miss { margin: 12px 0 0; display: inline-block; background: var(--lime); color: var(--ink); font-weight: 600; font-family: var(--fh); font-size: 16px; letter-spacing: -0.01em; padding: 6px 12px; border-radius: 10px; border: 2px solid var(--ink); }
+.ih-cap { margin-top: 18px; font-size: 13px; color: #DCE1FF; }
+
+/* Animated states (only when JS runs and motion is allowed) */
+.ih-chat.js .ih-q { visibility: hidden; }
+.ih-chat.js.s-q .ih-q { visibility: visible; }
+.ih-chat.js .ih-q-tr { opacity: 0; transition: opacity .35s; }
+.ih-chat.js.s-tr .ih-q-tr { opacity: 1; }
+.ih-chat.js.s-typing .ih-typing { display: inline-flex; }
+.ih-chat.js .ih-a { display: none; }
+.ih-chat.js.s-a .ih-a { display: block; animation: ihin .35s var(--ease); }
+.ih-chat.js .ih-list li { opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .35s var(--ease); }
+.ih-chat.js .ih-list li.on { opacity: 1; transform: none; }
+.ih-chat.js .ih-miss { opacity: 0; transform: translateX(-18px); transition: opacity .35s, transform .45s cubic-bezier(.3, 1.5, .5, 1); }
+.ih-chat.js.s-miss .ih-miss { opacity: 1; transform: none; }
+@keyframes ihin { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (min-width: 960px) {
+  .ih-hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(36px, 4vw, 72px); align-items: center; }
+  .ih-hero h1 { font-size: clamp(36px, 3.9vw, 62px); }
+}
+@media (max-width: 599.98px) {
+  .ih-chat { box-shadow: 7px 7px 0 var(--ink); }
+  .ih-chat-body { height: 400px; padding: 14px; }
+  .ih-q, .ih-q-tr { max-width: 94%; }
+  .ih-a { width: 100%; }
+}
+
 .ih-btn-line { border: 3px solid currentColor; color: inherit; background: transparent; }
 .ih-btn-line:hover { background: rgba(255,255,255,.1); }
 
@@ -23,7 +70,6 @@
 .ih-strip { margin-top: 16px; background: var(--blue); color: var(--white); border-radius: 22px; padding: clamp(24px, 3.4vw, 48px); }
 .ih-strip p { margin: 0 0 .6em; font-family: var(--fh); font-size: clamp(24px, 3vw, 44px); line-height: 1.08; letter-spacing: -0.03em; max-width: 30ch; }
 .ih-strip .ih-src { color: #DCE1FF; padding: 0; }
-.ih-close { font-weight: 600; font-size: clamp(22px, 1.4vw + 16px, 32px); line-height: 1.25; margin: clamp(32px, 4vw, 56px) 0 .5em; max-width: 34ch; }
 .ih-small { font-size: 15px; color: var(--muted); max-width: 70ch; margin: 0; }
 .ih-small a { color: var(--ink); text-underline-offset: 3px; }
 
