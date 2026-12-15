@@ -24,6 +24,11 @@ Paket yok. Önce dinleriz. 1) Tanışırız: 30 dakikalık, ücretsiz bir görü
 
 - ChatGPT görünürlüğü ve reklamları (https://sagen2.com/chatgpt/): ChatGPT işletme profili kurulumu, 30 günlük ChatGPT reklam testi ve aylık ChatGPT görünürlük takibi için lansman paketleri, fiyatlar ve sık sorulanlar.
 
+## Blog
+
+- Blog (https://sagen2.com/blog/): B2B pazarlama, yapay zekâ görünürlüğü ve yeni reklam modelleri üzerine yazılar.
+- ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli (https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, Jotform, Stream, Evernote ve StubGroup verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
+
 ## Araç
 
 - Citehound (https://getcitehound.com): saGen2'nin yapay zekâ görünürlüğü aracı. Bir sitenin ChatGPT, Gemini ve Perplexity tarafından ne kadar okunabildiğini ölçer.

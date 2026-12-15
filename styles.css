@@ -129,6 +129,8 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
   .nav { display: none; }
   .menu-btn { display: inline-flex; }
 }
+/* Blog link added to the nav: keep the header on one line just above the mobile breakpoint */
+@media (min-width: 900px) and (max-width: 1023.98px) { .nav ul { gap: 14px; } .nav a:not(.pill) { white-space: nowrap; } }
 
 .ov {
   position: fixed; inset: 0; z-index: 60; background: var(--ink); color: var(--paper);
