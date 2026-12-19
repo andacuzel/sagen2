@@ -36,7 +36,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 h1, h2, h3 { font-family: var(--fh); font-weight: 400; letter-spacing: -0.035em; margin: 0; overflow-wrap: break-word; }
 b, strong { font-weight: 600; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
-.hero :focus-visible, .ink :focus-visible, .final :focus-visible, .foot :focus-visible, .cg-hdr :focus-visible, .sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.hero :focus-visible, .ink :focus-visible, .final :focus-visible, .foot :focus-visible, .cg-hdr :focus-visible, .strip :focus-visible, .pk-dark :focus-visible { outline-color: var(--lime); }
+.sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .wrap { max-width: 1320px; margin: 0 auto; padding: 0 var(--pad); }
 
 /* ---------- Wordmark & buttons ---------- */

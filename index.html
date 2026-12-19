@@ -6,6 +6,7 @@
 <script>if(/[?&]tema=elektrik(&|$)/.test(location.search))document.documentElement.setAttribute('data-tema','elektrik');</script>
 <title>saGen2 — Başka türlü söylüyoruz</title>
 <meta name="description" content="saGen2; strateji, içerik, PR, sosyal medya, influencer pazarlaması, SEO ve yapay zekâ görünürlüğünü aynı masada toplayan bir iletişim ajansı.">
+<meta name="author" content="saGen2">
 <link rel="canonical" href="https://sagen2.com/">
 <link rel="alternate" hreflang="tr" href="https://sagen2.com/">
 <link rel="alternate" hreflang="en" href="https://sagen2.com/en/">
@@ -33,40 +34,137 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://sagen2.com/#org",
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://sagen2.com/#organization",
       "name": "saGen2",
       "url": "https://sagen2.com/",
-      "logo": "https://sagen2.com/favicon.svg",
-      "description": "saGen2; strateji, içerik, PR, sosyal medya, influencer pazarlaması, SEO ve yapay zekâ görünürlüğünü aynı masada toplayan bir iletişim ajansı. B2B'den B2C'ye.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://sagen2.com/apple-touch-icon.png"
+      },
+      "image": "https://sagen2.com/apple-touch-icon.png",
+      "slogan": "Başka Türlü Söylüyoruz.",
+      "description": "saGen2, B2B ve B2C markalara strateji, içerik, SEO, yapay zekâ görünürlüğü, reklam, sosyal medya, influencer, PR ve web hizmetleri veren, İstanbul merkezli, tam hizmet bir dijital pazarlama ajansıdır.",
       "email": "andac@sagen2.com",
-      "slogan": "Başka türlü söylüyoruz.",
-      "areaServed": { "@type": "Country", "name": "TR" },
-      "address": { "@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR" },
-      "founder": {
-        "@type": "Person",
-        "name": "Andaç Üzel",
-        "award": ["Sedat Simavi Radyo Ödülü"],
-        "description": "CMA Content Marketing Awards jüri üyesi, 2023–2025"
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Türkiye"
+      },
+      "knowsLanguage": [
+        "tr",
+        "en"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "andac@sagen2.com",
+        "availableLanguage": [
+          "tr",
+          "en"
+        ]
       },
       "knowsAbout": [
-        "Strateji ve konumlandırma",
-        "İçerik",
-        "Sosyal medya ve LinkedIn",
+        "Dijital pazarlama",
+        "Pazarlama stratejisi ve danışmanlık",
+        "Dışarıdan pazarlama yöneticiliği (fractional CMO)",
+        "Kampanya fikirleri",
+        "Metin yazarlığı",
+        "İçerik pazarlaması",
+        "Türkçe-İngilizce yerelleştirme",
+        "SEO",
+        "Yapay zekâ görünürlüğü (GEO)",
+        "ChatGPT Ads",
+        "Reklam yönetimi",
+        "Sosyal medya yönetimi",
+        "LinkedIn yönetimi",
+        "Topluluk yönetimi",
         "Influencer pazarlaması",
-        "PR ve itibar",
-        "Arama ve yapay zekâ görünürlüğü",
-        "Web ve otomasyon",
-        "Yapay zekâ ile çalışmak"
+        "PR ve itibar yönetimi",
+        "Kriz iletişimi",
+        "Web sitesi ve landing page",
+        "Dönüşüm optimizasyonu (CRO)",
+        "E-posta pazarlaması ve pazarlama otomasyonu",
+        "Yapay zekâ içerik akışları ve pazarlama ajanları",
+        "Grafik tasarım",
+        "Marka kimliği"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/sagen2agency/",
+        "https://getcitehound.com"
+      ],
+      "founder": {
+        "@id": "https://sagen2.com/#andac-uzel"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sagen2.com/#andac-uzel",
+      "name": "Andaç Üzel",
+      "jobTitle": "Kurucu, Strateji Direktörü",
+      "url": "https://sagen2.com/hakkimizda",
+      "description": "saGen2'nin kurucusu. İçerik ve iletişim alanında yaklaşık 10 yıllık deneyim: haber medyası (Mynet, Milliyet.com.tr), B2B teknoloji (Protel), ilaç (Sanofi) ve B2B üretim (Essentra Components; küresel PR operasyonlarını bir PR ajansıyla birlikte yönetti). Londra merkezli Content Marketing Association'ın Content Marketing Awards programında 2023, 2024 ve 2025'te jüri üyesi. MACMA üyesi. Radyo programı yaptı; Sedat Simavi Radyo Ödülü sahibi.",
+      "sameAs": [
+        "https://www.linkedin.com/in/andacuzel"
+      ],
+      "worksFor": {
+        "@id": "https://sagen2.com/#organization"
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "MACMA (The Media, Audience & Content Marketing Association)"
+      },
+      "award": [
+        "Sedat Simavi Radyo Ödülü"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://sagen2.com/#site",
+      "@id": "https://sagen2.com/#website",
       "name": "saGen2",
       "url": "https://sagen2.com/",
       "inLanguage": "tr",
-      "publisher": { "@id": "https://sagen2.com/#org" }
+      "publisher": {
+        "@id": "https://sagen2.com/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://sagen2.com/#citehound",
+      "name": "Citehound",
+      "url": "https://getcitehound.com",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "saGen2'nin geliştirdiği yapay zekâ görünürlüğü tarayıcısı ve atıf takip aracı.",
+      "creator": {
+        "@id": "https://sagen2.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://sagen2.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sagen2.com/#webpage",
+      "url": "https://sagen2.com/",
+      "name": "saGen2 — Başka türlü söylüyoruz",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://sagen2.com/#website"
+      },
+      "about": {
+        "@id": "https://sagen2.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://sagen2.com/#organization"
+      }
     }
   ]
 }
@@ -81,9 +179,9 @@
   <a class="logo" href="#" aria-label="saGen2, sayfanın başına dön">sa<span class="a">G</span>en<span class="a">2</span></a>
   <nav class="nav" aria-label="Ana menü">
     <ul>
-      <li><a href="#hizmetler">Ne yapıyoruz</a></li>
+      <li><a href="/hizmetler">Hizmetler</a></li>
       <li><a href="#surec">Nasıl çalışıyoruz</a></li>
-      <li><a href="#hakkimizda">Hakkımızda</a></li>
+      <li><a href="/hakkimizda">Hakkımızda</a></li>
       <li><a href="/blog/">Blog</a></li>
       <li><a class="pill pill-acc pill-sm" href="#iletisim">Konuşalım</a></li>
     </ul>
@@ -98,9 +196,9 @@
 <div class="ov" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menü">
   <button class="pill pill-out pill-sm ov-close" id="menu-close" type="button">Kapat</button>
   <ul>
-    <li><a href="#hizmetler">Ne yapıyoruz</a></li>
+    <li><a href="/hizmetler">Hizmetler</a></li>
     <li><a href="#surec">Nasıl çalışıyoruz</a></li>
-    <li><a href="#hakkimizda">Hakkımızda</a></li>
+    <li><a href="/hakkimizda">Hakkımızda</a></li>
     <li><a href="/blog/">Blog</a></li>
     <li><a class="pill pill-acc" href="#iletisim">Konuşalım</a></li>
   </ul>
@@ -198,7 +296,7 @@
       <li><span class="num">07</span><h3>Web ve otomasyon</h3><p>Siteler, landing page'ler, e-posta ve pazarlama otomasyonu.</p></li>
       <li><span class="num">08</span><h3>Yapay zekâ ile çalışmak</h3><p>Ekibinize yapay zekâyla içerik üretmeyi öğretir, iş akışını birlikte kurarız.</p></li>
     </ol>
-    <p class="btns"><a class="pill pill-out" href="/ihracat">İhracatçılar için yapay zekâ görünürlüğü →</a></p>
+    <p class="btns"><a class="pill pill-acc-pri" href="/hizmetler">Tüm hizmetler →</a> <a class="pill pill-out" href="/hizmetler/yapay-zeka-gorunurlugu">Yapay zekâ görünürlüğü ve GEO →</a> <a class="pill pill-out" href="/ihracat">İhracatçılar için yapay zekâ görünürlüğü →</a></p>
     <p class="hook">Nasıl mı çalışıyoruz? <span aria-hidden="true">↓</span></p>
   </div>
 </section>
@@ -236,6 +334,7 @@
       <li>Sedat Simavi Radyo Ödülü</li>
     </ul>
     <p class="small">Bant, kurucunun daha önce çalıştığı kurumları gösterir; müşteri listesi değildir.</p>
+    <p class="btns"><a class="pill pill-out" href="/hakkimizda">Ekibimizi tanıyın →</a></p>
     <p class="hook">Ve buraya kadar geldiniz. <span aria-hidden="true">↓</span></p>
   </div>
 </section>
@@ -258,6 +357,8 @@
     <p class="alt-contact">Takvim size uymuyorsa: <a href="mailto:andac@sagen2.com">andac@sagen2.com</a></p>
     <footer class="foot">
       <a class="logo" href="#" aria-label="saGen2, sayfanın başına dön">sa<span class="a">G</span>en<span class="a">2</span></a>
+      <a href="/hizmetler">Hizmetler</a>
+      <a href="/hakkimizda">Hakkımızda</a>
       <a href="/blog/">Blog</a>
       <a href="/ihracat">İhracat</a>
       <a href="mailto:andac@sagen2.com">andac@sagen2.com</a>
