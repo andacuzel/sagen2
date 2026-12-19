@@ -20,6 +20,11 @@ saGen2'yi Andaç Üzel kurdu. On yılı aşkın süre haber merkezlerinde, sık�
 Paket yok. Önce dinleriz. 1) Tanışırız: 30 dakikalık, ücretsiz bir görüşme. 2) Ölçeriz. 3) Sorarız: doğru soruları sorarız (kime, nerede, ne kadar?), ardından size özel kapsam ve fiyatı çıkarırız. 4) Söyleriz: işi yaparız, sonuçları her ay birlikte okuruz.
 Çalışma şekilleri: proje bazlı, aylık, dışarıdan pazarlama yöneticiliği.
 
+## Sayfalar
+
+- İhracatçılar için yapay zekâ görünürlüğü (https://sagen2.com/ihracat): Gıda, tekstil ve otomotiv yan sanayi ihracatçılarının ChatGPT, Gemini ve Google cevaplarında yabancı alıcının karşısına çıkması; paketler ve fiyatlar (euro).
+- AI visibility for Turkish exporters (https://sagen2.com/export): English version of the exporters page.
+
 ## Blog
 
 - Blog (https://sagen2.com/blog/): B2B pazarlama, yapay zekâ görünürlüğü ve yeni reklam modelleri üzerine yazılar.

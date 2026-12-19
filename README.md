@@ -29,6 +29,10 @@ scripts/indexnow.sh https://sagen2.com/blog/new-post/ # only specific URLs
 
   The key file (`<key>.txt` at the site root) must stay in place; the script checks it is live first.
 
+## Exporter pages
+
+`/ihracat` (Turkish) and `/export` (English) are indexable and live in `ihracat.html` / `export.html` at the root, so GitHub Pages serves them without a trailing-slash redirect. Do not create an `ihracat/` or `export/` folder: it would turn `/ihracat` into a redirect. Styles: `/chatgpt/chatgpt.css` + `/ihracat.css`.
+
 ## Hidden pages
 
-`/chatgpt/`, `/en/chatgpt/`, `/gida-ihracati/` (and its `ornek-*` demos) and the `/ihracat/` redirect stubs carry `noindex, nofollow`, are not in the sitemap and are not linked from public pages. Keep it that way.
+`/chatgpt/`, `/en/chatgpt/` and `/gida-ihracati/` (and its `ornek-*` demos) carry `noindex, nofollow`, are not in the sitemap and are not linked from public pages. Keep it that way.
