@@ -88,6 +88,7 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
 }
 .pill:hover { transform: translateY(-2px); }
 .pill-acc { background: var(--accent); color: var(--ink); }
+.pill-acc-pri { background: var(--primary); color: var(--paper); border-color: var(--primary); }
 .pill-out { background: transparent; color: inherit; border-color: currentColor; }
 .pill-out:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .pill-sm { min-height: 44px; font-size: 16px; padding: .5em 1.1em; }

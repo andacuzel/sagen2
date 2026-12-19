@@ -6,6 +6,7 @@
 <meta name="robots" content="index, follow">
 <title>İhracatçılar için yapay zekâ görünürlüğü | saGen2</title>
 <meta name="description" content="Yabancı alıcılar tedarikçi listesini artık ChatGPT, Gemini ve Google&#x27;a soruyor. saGen2, Türk ihracatçı üreticilerin bu cevaplarda yer almasını sağlıyor.">
+<meta name="author" content="saGen2">
 <link rel="canonical" href="https://sagen2.com/ihracat">
 <link rel="alternate" hreflang="tr" href="https://sagen2.com/ihracat">
 <link rel="alternate" hreflang="en" href="https://sagen2.com/export">
@@ -28,6 +29,120 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://sagen2.com/#organization",
+      "name": "saGen2",
+      "url": "https://sagen2.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://sagen2.com/apple-touch-icon.png"
+      },
+      "image": "https://sagen2.com/apple-touch-icon.png",
+      "slogan": "Başka Türlü Söylüyoruz.",
+      "description": "saGen2, B2B ve B2C markalara strateji, içerik, SEO, yapay zekâ görünürlüğü, reklam, sosyal medya, influencer, PR ve web hizmetleri veren, İstanbul merkezli, tam hizmet bir dijital pazarlama ajansıdır.",
+      "email": "andac@sagen2.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Türkiye"
+      },
+      "knowsLanguage": [
+        "tr",
+        "en"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "andac@sagen2.com",
+        "availableLanguage": [
+          "tr",
+          "en"
+        ]
+      },
+      "knowsAbout": [
+        "Dijital pazarlama",
+        "Pazarlama stratejisi ve danışmanlık",
+        "Dışarıdan pazarlama yöneticiliği (fractional CMO)",
+        "Kampanya fikirleri",
+        "Metin yazarlığı",
+        "İçerik pazarlaması",
+        "Türkçe-İngilizce yerelleştirme",
+        "SEO",
+        "Yapay zekâ görünürlüğü (GEO)",
+        "ChatGPT Ads",
+        "Reklam yönetimi",
+        "Sosyal medya yönetimi",
+        "LinkedIn yönetimi",
+        "Topluluk yönetimi",
+        "Influencer pazarlaması",
+        "PR ve itibar yönetimi",
+        "Kriz iletişimi",
+        "Web sitesi ve landing page",
+        "Dönüşüm optimizasyonu (CRO)",
+        "E-posta pazarlaması ve pazarlama otomasyonu",
+        "Yapay zekâ içerik akışları ve pazarlama ajanları",
+        "Grafik tasarım",
+        "Marka kimliği"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/sagen2agency/",
+        "https://getcitehound.com"
+      ],
+      "founder": {
+        "@id": "https://sagen2.com/#andac-uzel"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sagen2.com/#andac-uzel",
+      "name": "Andaç Üzel",
+      "jobTitle": "Kurucu, Strateji Direktörü",
+      "url": "https://sagen2.com/hakkimizda",
+      "description": "saGen2'nin kurucusu. İçerik ve iletişim alanında yaklaşık 10 yıllık deneyim: haber medyası (Mynet, Milliyet.com.tr), B2B teknoloji (Protel), ilaç (Sanofi) ve B2B üretim (Essentra Components; küresel PR operasyonlarını bir PR ajansıyla birlikte yönetti). Londra merkezli Content Marketing Association'ın Content Marketing Awards programında 2023, 2024 ve 2025'te jüri üyesi. MACMA üyesi.",
+      "sameAs": [
+        "https://www.linkedin.com/in/andacuzel"
+      ],
+      "worksFor": {
+        "@id": "https://sagen2.com/#organization"
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "MACMA (The Media, Audience & Content Marketing Association)"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sagen2.com/#website",
+      "name": "saGen2",
+      "url": "https://sagen2.com/",
+      "inLanguage": "tr",
+      "publisher": {
+        "@id": "https://sagen2.com/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://sagen2.com/#citehound",
+      "name": "Citehound",
+      "url": "https://getcitehound.com",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "saGen2'nin geliştirdiği yapay zekâ görünürlüğü tarayıcısı ve atıf takip aracı.",
+      "creator": {
+        "@id": "https://sagen2.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://sagen2.com/#organization"
+      }
+    },
+    {
       "@type": "Service",
       "@id": "https://sagen2.com/ihracat#service",
       "name": "İhracatçılar için yapay zekâ görünürlüğü",
@@ -37,9 +152,7 @@
       "inLanguage": "tr",
       "areaServed": "TR",
       "provider": {
-        "@type": "Organization",
-        "name": "saGen2",
-        "url": "https://sagen2.com"
+        "@id": "https://sagen2.com/#organization"
       },
       "offers": [
         {
@@ -117,6 +230,23 @@
             "@type": "Answer",
             "text": "Türkçe ve İngilizce ekibimizle; Arapça, Almanca, İtalyanca, Rusça ve Fransızca için yapay zekâ destekli çeviri ve anadili kontrolüyle."
           }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana sayfa",
+          "item": "https://sagen2.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "İhracatçılar için yapay zekâ görünürlüğü",
+          "item": "https://sagen2.com/ihracat"
         }
       ]
     }
@@ -353,6 +483,8 @@
       <p class="foot-brand"><a class="logo" href="/" aria-label="saGen2 ana sayfa">sa<b>G</b>en<b>2</b></a> <span class="slogan">Başka Türlü Söylüyoruz.</span></p>
       <ul class="foot-links">
         <li><a href="/">sagen2.com</a></li>
+        <li><a href="/hizmetler">Hizmetler</a></li>
+        <li><a href="/hakkimizda">Hakkımızda</a></li>
         <li><a href="https://www.instagram.com/sagen2agency/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="mailto:andac@sagen2.com">andac@sagen2.com</a></li>
       </ul>

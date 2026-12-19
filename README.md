@@ -29,6 +29,13 @@ scripts/indexnow.sh https://sagen2.com/blog/new-post/ # only specific URLs
 
   The key file (`<key>.txt` at the site root) must stay in place; the script checks it is live first.
 
+## Services, About and the entity layer
+
+- `/hizmetler` (`hizmetler.html`), nine service pages (`hizmetler/<slug>.html` → `/hizmetler/<slug>`) and `/hakkimizda` (`hakkimizda.html`). Styles: `/styles.css` + `/blog/blog.css` + `/sayfa.css`. Extensionless URLs, same as the exporter pages.
+- Every public page carries one JSON-LD `@graph` with the same entity nodes: Organization + ProfessionalService (`https://sagen2.com/#organization`), Person (`#andac-uzel`), WebSite (`#website`) and Citehound (`#citehound`). Keep these nodes identical on every page; page-specific nodes (Service, FAQPage, BreadcrumbList, BlogPosting…) go next to them.
+- FAQPage text must match the visible questions and answers word for word.
+- `llms.txt` is the short map; `llms-full.txt` holds the plain text of the About and service pages. Update both when those pages change. Hidden pages never go in either file or the sitemap.
+
 ## Exporter pages
 
 `/ihracat` (Turkish) and `/export` (English) are indexable and live in `ihracat.html` / `export.html` at the root, so GitHub Pages serves them without a trailing-slash redirect. Do not create an `ihracat/` or `export/` folder: it would turn `/ihracat` into a redirect. Styles: `/chatgpt/chatgpt.css` + `/ihracat.css`.

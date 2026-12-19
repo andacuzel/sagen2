@@ -269,3 +269,13 @@ h2:hover .hlink, .hlink:focus-visible, .hlink.done { opacity: 1; }
 .rn-card:hover { background: var(--primary); color: var(--paper); border-color: var(--primary); }
 .rn-card:hover .rn-l, .rn-card:hover .rn-a { color: var(--accent); }
 .rn-card:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+/* Author box + related service (posts) */
+.post-meta .col { display: grid; gap: 14px; }
+.abox { background: #fff; border: 2px solid var(--ink); border-radius: 22px; padding: 22px 24px; color: var(--ink); }
+.abox p { margin: 0 0 .6em; font-size: 18px; line-height: 1.5; }
+.abox p:last-child { margin-bottom: 0; }
+.abox .abox-l { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--primary); }
+.abox a { font-weight: 600; color: var(--primary); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.byline a { color: inherit; text-underline-offset: 4px; }
+.post-meta + .pcta { margin-top: clamp(40px, 7vh, 72px); }

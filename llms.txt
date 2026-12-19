@@ -1,61 +1,46 @@
 # saGen2
 
-> saGen2; strateji, içerik, PR, sosyal medya, influencer pazarlaması, SEO ve yapay zekâ görünürlüğünü aynı masada toplayan bir iletişim ajansı. B2B'den B2C'ye. İstanbul merkezli. Slogan: "Başka türlü söylüyoruz."
-
-saGen2'yi Andaç Üzel kurdu. On yılı aşkın süre haber merkezlerinde, sıkı kurallarla yönetilen şirketlerde ve küresel bir üreticinin pazarlama ekibinde çalıştı; uluslararası PR operasyonları yönetti, radyo programı yaptı, Londra'da içerik pazarlaması ödüllerinde jüri üyeliği yaptı (CMA Content Marketing Awards jüri üyesi, 2023–2025). Sedat Simavi Radyo Ödülü sahibi.
+> saGen2, İstanbul merkezli, tam hizmet veren bir dijital pazarlama ajansı. B2B ve B2C markalar için strateji, içerik, SEO, yapay zekâ görünürlüğü (GEO), reklam, sosyal medya, influencer pazarlaması, PR ve web işlerini tek ekipte yürütür. Türkçe ve İngilizce çalışır; kalıp paketi yoktur, kapsam ve fiyat her müşteri için ayrı belirlenir. Slogan: "Başka Türlü Söylüyoruz."
 
 ## Hizmetler
 
-1. Strateji ve konumlandırma: Ne söyleyeceğinize birlikte karar veririz: kime, nerede, hangi tonla.
-2. İçerik: Okunan, kaydedilen, alıntılanan içerik. Blog, rapor, vaka çalışması, newsletter, video ve podcast.
-3. Sosyal medya ve LinkedIn: Şirketiniz ve yöneticileriniz için iki kuşağın da takip edeceği bir ses.
-4. Influencer pazarlaması: Markanıza gerçekten uyan içerik üreticilerini buluruz, iş birliğini baştan sona kurgular, sonucunu ölçeriz.
-5. PR ve itibar: Basın ilişkileri, röportajlar, sektör dergileri, kriz iletişimi ve ödül başvuruları.
-6. Arama ve yapay zekâ görünürlüğü: SEO ve GEO. Google'da ve ChatGPT'de adınız geçsin diye.
-7. Web ve otomasyon: Siteler, landing page'ler, e-posta ve pazarlama otomasyonu.
-8. Yapay zekâ ile çalışmak: Ekibinize yapay zekâyla içerik üretmeyi öğretir, iş akışını birlikte kurarız.
+- [Hizmetler](https://sagen2.com/hizmetler): Tüm hizmetlerin özeti ve bağlantıları.
+- [Yapay zekâ görünürlüğü ve GEO hizmeti](https://sagen2.com/hizmetler/yapay-zeka-gorunurlugu): ChatGPT, Gemini, Perplexity ve Google AI Overviews cevaplarında markanızın doğru anlatılması ve önerilmesi için ölçüm, düzeltme ve atıf takibi.
+- [SEO hizmeti ve arama motoru optimizasyonu](https://sagen2.com/hizmetler/seo): Teknik SEO, sayfa içi optimizasyon, bağlantı kazanımı, yerel SEO ve e-ticaret SEO'su.
+- [İçerik pazarlaması ve metin yazarlığı hizmeti](https://sagen2.com/hizmetler/icerik-pazarlamasi): B2B ve B2C içerik, metin yazarlığı, ghostwriting, newsletter, podcast ve YouTube içerikleri, Türkçe-İngilizce yerelleştirme.
+- [Sosyal medya yönetimi ve LinkedIn yönetimi hizmeti](https://sagen2.com/hizmetler/sosyal-medya-yonetimi): Instagram, LinkedIn ve diğer kanallarda hesap yönetimi, topluluk yönetimi, kampanya fikirleri ve grafik tasarım.
+- [Reklam yönetimi: ChatGPT Ads, Meta, LinkedIn ve TikTok](https://sagen2.com/hizmetler/reklam-yonetimi): ChatGPT Ads, Meta ve Instagram, LinkedIn ve TikTok reklamlarının kurulumu, yönetimi ve raporlanması.
+- [Influencer pazarlaması hizmeti](https://sagen2.com/hizmetler/influencer-pazarlamasi): Markanıza gerçekten uyan içerik üreticilerini bulmak, iş birliğini kurgulamak ve sonucunu ölçmek.
+- [PR ve itibar yönetimi hizmeti](https://sagen2.com/hizmetler/pr-ve-itibar-yonetimi): Basın ilişkileri, yönetici röportajları, kriz iletişimi, ödül başvuruları ve etkinlikler.
+- [Pazarlama stratejisi ve danışmanlık hizmeti](https://sagen2.com/hizmetler/strateji-ve-danismanlik): Dışarıdan pazarlama yöneticiliği, yapay zekâ ve GEO atölyeleri, trend raporları, e-posta otomasyonu ve pazarlama ajanları.
+- [Web sitesi, landing page ve dönüşüm optimizasyonu](https://sagen2.com/hizmetler/web-sitesi-ve-donusum): Kurumsal siteler, landing page'ler, dönüşüm optimizasyonu, UX denetimi ve ek hizmet olarak marka kimliği.
 
-## Nasıl çalışıyoruz
+## Hakkımızda
 
-Paket yok. Önce dinleriz. 1) Tanışırız: 30 dakikalık, ücretsiz bir görüşme. 2) Ölçeriz. 3) Sorarız: doğru soruları sorarız (kime, nerede, ne kadar?), ardından size özel kapsam ve fiyatı çıkarırız. 4) Söyleriz: işi yaparız, sonuçları her ay birlikte okuruz.
-Çalışma şekilleri: proje bazlı, aylık, dışarıdan pazarlama yöneticiliği.
+- [saGen2 hakkında](https://sagen2.com/hakkimizda): Ekip (strateji, içerik ve sosyal medya; grafik tasarım ve fotoğraf; video ve prodüksiyon), kurucu Andaç Üzel, Citehound ve çalışma modeli (6 ila 12 aylık, yenilenebilir çalışmalar).
 
 ## Sayfalar
 
-- İhracatçılar için yapay zekâ görünürlüğü (https://sagen2.com/ihracat): Gıda, tekstil ve otomotiv yan sanayi ihracatçılarının ChatGPT, Gemini ve Google cevaplarında yabancı alıcının karşısına çıkması; paketler ve fiyatlar (euro).
-- AI visibility for Turkish exporters (https://sagen2.com/export): English version of the exporters page.
+- [İhracatçılar için yapay zekâ görünürlüğü](https://sagen2.com/ihracat): Türk ihracatçı üreticilerin ChatGPT, Gemini ve Google cevaplarında yabancı alıcının karşısına çıkması.
+- [AI visibility for Turkish exporters](https://sagen2.com/export): İhracatçılar sayfasının İngilizce versiyonu.
+- [English homepage](https://sagen2.com/en/): saGen2 in English.
 
 ## Blog
 
-- Blog (https://sagen2.com/blog/): B2B pazarlama, yapay zekâ görünürlüğü ve yeni reklam modelleri üzerine yazılar.
-- Google 4. sayfayı kapattı: SEO raporlarınızı şimdi nasıl okumalısınız? (https://sagen2.com/blog/google-4-sayfa-seo-raporlari/): Google'ın 4. sayfadan itibaren oturum açmayı zorunlu kılması, SEO araçlarının ilk 30 sonuçla sınırlanması, raporların nasıl okunacağı ve yapay zekâ görünürlüğüne olası etkisi.
-- ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli (https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, Jotform, Stream, Evernote ve StubGroup verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
+- [Blog](https://sagen2.com/blog/): Pazarlama, yapay zekâ görünürlüğü ve yeni reklam modelleri üzerine yazılar.
+- [Google 4. sayfayı kapattı: SEO raporlarınızı şimdi nasıl okumalısınız?](https://sagen2.com/blog/google-4-sayfa-seo-raporlari/): Google'ın 4. sayfadan itibaren oturum açmayı zorunlu kılması, SEO raporlarının nasıl okunacağı ve yapay zekâ görünürlüğüne etkisi.
+- [ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli](https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, reklamveren verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
 
-## Araç
+## Ürün
 
-- Citehound (https://getcitehound.com): saGen2'nin yapay zekâ görünürlüğü aracı. Bir sitenin ChatGPT, Gemini ve Perplexity tarafından ne kadar okunabildiğini ölçer.
+- [Citehound](https://getcitehound.com): saGen2'nin geliştirdiği yapay zekâ görünürlüğü tarayıcısı ve atıf takip aracı. MCP bağlayıcısı Claude'un bağlayıcı dizininde listelenir. saGen2 yapay zekâ görünürlüğü hizmetini Citehound ile verir.
+
+## Tam metin
+
+- [llms-full.txt](https://sagen2.com/llms-full.txt): Hakkımızda ve tüm hizmet sayfalarının düz metni.
 
 ## İletişim
 
 - E-posta: andac@sagen2.com
-- Görüşme planlamak için: https://calendar.app.google/d4jYqg6jtDRkWPzV8
+- Instagram: https://www.instagram.com/sagen2agency/
 - Konum: İstanbul, Türkiye
-- Site: https://sagen2.com/
-
-## English
-
-English version: https://sagen2.com/en/
-
-saGen2 is an Istanbul-based communications agency where strategy, content, PR, social media, influencer marketing, SEO and AI visibility sit at the same table. B2B to B2C. Tagline: "We say it differently." Founded by Andaç Üzel (judge, CMA Content Marketing Awards, 2023–2025; Sedat Simavi Radio Award).
-
-Services:
-1. Strategy & positioning
-2. Content marketing
-3. Social media & LinkedIn
-4. Influencer marketing
-5. PR & reputation
-6. SEO & AI visibility (GEO)
-7. Websites & automation
-8. AI for your team
-
-Contact: andac@sagen2.com. Book a call: https://calendar.app.google/d4jYqg6jtDRkWPzV8
