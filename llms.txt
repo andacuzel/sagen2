@@ -44,3 +44,7 @@
 - E-posta: andac@sagen2.com
 - Instagram: https://www.instagram.com/sagen2agency/
 - Konum: İstanbul, Türkiye
+
+## Raporlar
+- [2027 B2B Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2b-pazarlama-egilimleri): B2B pazarlamayı değiştiren 6 trend, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.
+- [2027 B2C Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2c-pazarlama-egilimleri): B2C pazarlamayı değiştiren 7 trend, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.
