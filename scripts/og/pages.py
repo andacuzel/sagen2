@@ -8,6 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGES = {
  "ana-sayfa": ("tr", "saGen2", "İstanbul merkezli <b>dijital pazarlama ajansı</b>"),
  "en": ("en", "saGen2", "We say it <b>differently</b>"),
+ "chatgpt": ("tr", "saGen2", "ChatGPT reklamı ve <b>görünürlük paketleri</b>"),
  "export": ("en", "saGen2", "<b>AI visibility</b> for Turkish exporters"),
  "ihracat": ("tr", "saGen2", "İhracatçılar için <b>yapay zeka görünürlüğü</b>"),
  "hakkimizda": ("tr", "Hakkımızda", "<b>saGen2</b> hakkında"),

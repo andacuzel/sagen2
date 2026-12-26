@@ -35,7 +35,7 @@ Yapay zeka görünürlüğü işimizi Citehound üzerinde yürütüyoruz. Kısac
 
 Nasıl çalışıyoruz
 
-Kalıp paketimiz yok. Her markayla önce tanışıyor, bugünkü durumu ölçüyor, sonra kapsamı ve fiyatı o markaya göre çıkarıyoruz.
+Kalıp paketimiz yok. ChatGPT ve ihracat çalışmalarında ise kapsamı belli paketlerimiz var. Her markayla önce tanışıyor, bugünkü durumu ölçüyor, sonra kapsamı ve fiyatı o markaya göre çıkarıyoruz.
 Sürekli işleri 6 ila 12 aylık dönemlerle yürütüyoruz; dönem sonunda sonuçlara birlikte bakıp anlaşmayı yeniliyoruz. Lansman, site yapımı ya da atölye gibi işleri proje olarak da alıyoruz. Pazarlamayı yönetecek birine ihtiyaç duyan şirketlerle dışarıdan pazarlama yöneticiliği modeliyle de çalışıyoruz. Tüm hizmetlerimizin listesi Hizmetler sayfasında.
 Bizi Instagram'da da bulabilirsiniz: @sagen2agency.
 
@@ -306,7 +306,7 @@ Kimler için
 
 Reklama bütçe ayırıyorsunuz ama bu bütçenin neye harcandığını ve ne getirdiğini net göremiyorsanız, işe önce ölçüm kurulumundan başlamak gerekir.
 Meta'da satış yapan bir e-ticaret markası, LinkedIn'de belirli şirketlerdeki karar vericilere ulaşmak isteyen bir B2B şirketi, TikTok'ta genç bir kitleye yeni bir ürünü tanıtmak isteyen bir marka: Her biri farklı bir kurgu, farklı kreatif ve farklı bir ölçüt ister.
-ChatGPT Ads'i denemek isteyen ama nereden başlayacağını bilmeyen markalarla da çalışıyoruz. Bu yeni kanalı nasıl değerlendirdiğimizi ChatGPT Ads rehberimizde ayrıntılı anlattık.
+ChatGPT Ads'i denemek isteyen ama nereden başlayacağını bilmeyen markalarla da çalışıyoruz. Bu yeni kanalı nasıl değerlendirdiğimizi ChatGPT Ads rehberimizde ayrıntılı anlattık. 30 günlük test paketinin kapsamı ve fiyatı ChatGPT paketleri sayfamızda.
 
 Ne yapıyoruz
 
@@ -338,7 +338,7 @@ Sık sorulan sorular
 ChatGPT Ads nedir?ChatGPT Ads, ChatGPT içinde sponsorlu olarak gösterilen reklamlar. Markalara, ürünlerinin çözebileceği bir sorunu araştıran kullanıcılarla temas kurma imkanı veriyor. Kanalı ve ilk verileri blogumuzdaki rehberde ayrıntılı anlattık.
 Hangi reklam platformlarını yönetiyorsunuz?ChatGPT Ads, Meta (Facebook ve Instagram), LinkedIn ve TikTok reklamlarını yönetiyoruz. Hangi kanalın size uyduğunu hedef kitlenize ve satış sürecinize bakarak birlikte seçiyoruz.
 B2B şirketler LinkedIn reklamlarını mı, Meta reklamlarını mı seçmeli?Belirli sektörlerdeki ve unvanlardaki karar vericilere ulaşmak gerekiyorsa LinkedIn'in hedefleme seçenekleri daha uygun. Daha geniş bir kitleye ya da yeniden hedeflemeye dayalı kampanyalarda Meta da iş görebilir. Çoğu zaman ikisini farklı görevlerle birlikte kullanmayı öneriyoruz.
-Reklam yönetimi ücreti nasıl belirleniyor?Yönettiğimiz kanal sayısı, kampanya yoğunluğu ve kreatif üretim ihtiyacı ücreti belirliyor. Sabit bir fiyat listemiz yok; ilk görüşmede kapsamı çıkarıp teklif hazırlıyoruz.
+Reklam yönetimi ücreti nasıl belirleniyor?Yönettiğimiz kanal sayısı, kampanya yoğunluğu ve kreatif üretim ihtiyacı ücreti belirliyor. ChatGPT Ads test paketinin fiyatı sabit; diğer çalışmalar için ilk görüşmede kapsamı çıkarıp teklif hazırlıyoruz.
 Reklam kreatiflerini de siz mi hazırlıyorsunuz?Evet. Reklam metinlerini, görselleri ve kısa videoları ekibimiz hazırlıyor. Elinizde marka görselleri ya da videolar varsa onları da kampanyalara uyarlıyoruz.
 Küçük bir bütçeyle reklama başlamak mantıklı mı?Başlangıçta amaç hangi kitlenin ve mesajın işe yaradığını öğrenmek olduğu için sınırlı bir test bütçesiyle başlamak çoğu zaman doğru. Neyin çalıştığı görüldükçe bütçeyi o kampanyalara kaydırıyoruz. Bütçe önerisini hedefinize göre ilk görüşmede birlikte konuşuyoruz.
 

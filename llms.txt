@@ -1,6 +1,6 @@
 # saGen2
 
-> saGen2, İstanbul merkezli, tam hizmet veren bir dijital pazarlama ajansı. B2B ve B2C markalar için strateji, içerik, SEO, yapay zeka görünürlüğü (GEO), reklam, sosyal medya, influencer pazarlaması, PR ve web işlerini tek ekipte yürütür. Türkçe ve İngilizce çalışır; kalıp paketi yoktur, kapsam ve fiyat her müşteri için ayrı belirlenir. Slogan: "Başka Türlü Söylüyoruz."
+> saGen2, İstanbul merkezli, tam hizmet veren bir dijital pazarlama ajansı. B2B ve B2C markalar için strateji, içerik, SEO, yapay zeka görünürlüğü (GEO), reklam, sosyal medya, influencer pazarlaması, PR ve web işlerini tek ekipte yürütür. Türkçe ve İngilizce çalışır; kalıp paketi yoktur, kapsam ve fiyat her müşteri için ayrı belirlenir. ChatGPT ve ihracat çalışmalarında ise kapsamı belli paketleri vardır. Slogan: "Başka Türlü Söylüyoruz."
 
 ## Hizmetler
 
@@ -22,6 +22,7 @@
 ## Sayfalar
 
 - [İhracatçılar için yapay zeka görünürlüğü](https://sagen2.com/ihracat): Türk ihracatçı üreticilerin ChatGPT, Gemini ve Google cevaplarında yabancı alıcının karşısına çıkması.
+- [ChatGPT reklamı ve görünürlük paketleri](https://sagen2.com/chatgpt/): ChatGPT işletme profili kurulumu, ChatGPT Ads yönetimi ve aylık görünürlük takibi. Paketlerin içeriği ve fiyatları burada. B2B ve B2C markalar için.
 - [AI visibility for Turkish exporters](https://sagen2.com/export): İhracatçılar sayfasının İngilizce versiyonu.
 - [English homepage](https://sagen2.com/en/): saGen2 in English.
 

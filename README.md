@@ -42,4 +42,4 @@ scripts/indexnow.sh https://sagen2.com/blog/new-post/ # only specific URLs
 
 ## Hidden pages
 
-`/chatgpt/`, `/en/chatgpt/` and `/gida-ihracati/` (and its `ornek-*` demos) carry `noindex, nofollow`, are not in the sitemap and are not linked from public pages. Keep it that way.
+`/en/chatgpt/` and `/gida-ihracati/` (and its `ornek-*` demos) carry `noindex, nofollow`, are not in the sitemap and are not linked from public pages. Keep it that way. `/chatgpt/` is public and indexable; it has no hreflang link to `/en/chatgpt/`.

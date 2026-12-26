@@ -307,6 +307,22 @@
   }
 
   /* ---------- Sticky mobile CTA: after the hero, hidden from the final CTA down ---------- */
+  /* Mobile menu (same behaviour as main.js; only the Turkish page has one) */
+  var mBtn = d.getElementById('menu-btn'), menu = d.getElementById('menu'), mClose = d.getElementById('menu-close');
+  if (mBtn && menu && mClose) {
+    var setMenu = function (open, back) {
+      menu.hidden = !open;
+      mBtn.setAttribute('aria-expanded', String(open));
+      root.classList.toggle('menu-open', open);
+      if (open) mClose.focus(); else if (back) mBtn.focus();
+    };
+    mBtn.addEventListener('click', function () { setMenu(true); });
+    mClose.addEventListener('click', function () { setMenu(false, true); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) setMenu(false, true); });
+    window.addEventListener('resize', function () { if (!menu.hidden && window.innerWidth >= 900) setMenu(false); });
+  }
+
   if (mcta && hero && son) {
     var tick2 = false;
     function upd2() {
