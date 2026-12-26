@@ -28,6 +28,7 @@
 ## Blog
 
 - [Blog](https://sagen2.com/blog/): Pazarlama, yapay zekâ görünürlüğü ve yeni reklam modelleri üzerine yazılar.
+- [Herkes ChatGPT'de markanızı aynı şekilde mi görüyor?](https://sagen2.com/blog/chatgpt-kisisellestirme-marka-gorunurlugu/): ChatGPT aynı soruya farklı kullanıcılara farklı markalar önerebiliyor. OpenAI'nin açıklaması ışığında GEO ölçümünde tutarlılığı nasıl test edeceğinizi anlatıyoruz.
 - [Google 4. sayfayı kapattı: SEO raporlarınızı şimdi nasıl okumalısınız?](https://sagen2.com/blog/google-4-sayfa-seo-raporlari/): Google'ın 4. sayfadan itibaren oturum açmayı zorunlu kılması, SEO raporlarının nasıl okunacağı ve yapay zekâ görünürlüğüne etkisi.
 - [ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli](https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, reklamveren verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
 
