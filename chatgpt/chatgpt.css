@@ -478,7 +478,7 @@ b, strong { font-weight: 600; }
 html.menu-open body { overflow: hidden; }
 @media (max-width: 899.98px) { .cg-nav { display: none; } .cg-menu-btn { display: inline-flex; } }
 @media (max-width: 479.98px) { .cg-hdr { gap: 10px; } .cg-hdr-r { gap: 6px; } .cg-hdr-r .btn { padding: .5em .85em; font-size: 14px; white-space: nowrap; } }
-.crumbs { font-size: 16px; font-weight: 600; margin: 0 0 1.4em; color: #CFCAC1; }
+.crumbs { font-size: 16px; font-weight: 600; margin: 0 0 1.4em; color: var(--cream); }
 .crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; }
 .crumbs li:not(:last-child)::after { content: "›"; margin: 0 .55em; }
 .crumbs a { text-underline-offset: 4px; }
@@ -494,3 +494,6 @@ html.menu-open body { overflow: hidden; }
 @media (max-width: 767.98px) { .rel { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 359.98px) { .cg-hdr-r .btn-lime { display: none; } } /* still in the menu and the sticky bar */
 .pk-price .new small { white-space: nowrap; }
+.feat-dark :focus-visible { outline-color: var(--lime); }
+.btn:active { transform: none; }
+h3 { text-wrap: balance; }

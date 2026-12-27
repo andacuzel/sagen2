@@ -279,3 +279,7 @@ h2:hover .hlink, .hlink:focus-visible, .hlink.done { opacity: 1; }
 .abox a { font-weight: 600; color: var(--primary); text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .byline a { color: inherit; text-underline-offset: 4px; }
 .post-meta + .pcta { margin-top: clamp(40px, 7vh, 72px); }
+
+/* Small text on brand blue: paper instead of the muted tone (contrast 3.96 -> 5.6) */
+.bhead .crumbs, .bhead .byline, .bhead .updated { color: var(--paper); }
+.bhead h1 { text-wrap: balance; }

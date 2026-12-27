@@ -12,7 +12,7 @@
 - [Reklam yönetimi: ChatGPT Ads, Meta, LinkedIn ve TikTok](https://sagen2.com/hizmetler/reklam-yonetimi): ChatGPT Ads, Meta ve Instagram, LinkedIn ve TikTok reklamlarının kurulumu, yönetimi ve raporlanması.
 - [Influencer pazarlaması hizmeti](https://sagen2.com/hizmetler/influencer-pazarlamasi): Markanıza gerçekten uyan içerik üreticilerini bulmak, iş birliğini kurgulamak ve sonucunu ölçmek.
 - [PR ve itibar yönetimi hizmeti](https://sagen2.com/hizmetler/pr-ve-itibar-yonetimi): Basın ilişkileri, yönetici röportajları, kriz iletişimi, ödül başvuruları ve etkinlikler.
-- [Pazarlama stratejisi ve danışmanlık hizmeti](https://sagen2.com/hizmetler/strateji-ve-danismanlik): Dışarıdan pazarlama yöneticiliği, yapay zeka ve GEO atölyeleri, trend raporları, e-posta otomasyonu ve pazarlama ajanları.
+- [Pazarlama stratejisi ve danışmanlık hizmeti](https://sagen2.com/hizmetler/strateji-ve-danismanlik): Dışarıdan pazarlama yöneticiliği, yapay zeka ve GEO atölyeleri, eğilim raporları, e-posta otomasyonu ve pazarlama ajanları.
 - [Web sitesi, landing page ve dönüşüm optimizasyonu](https://sagen2.com/hizmetler/web-sitesi-ve-donusum): Kurumsal siteler, landing page'ler, dönüşüm optimizasyonu, UX denetimi ve ek hizmet olarak marka kimliği.
 
 ## Hakkımızda
@@ -29,7 +29,7 @@
 ## Blog
 
 - [Blog](https://sagen2.com/blog/): Pazarlama, yapay zeka görünürlüğü ve yeni reklam modelleri üzerine yazılar.
-- [Herkes ChatGPT'de markanızı aynı şekilde mi görüyor?](https://sagen2.com/blog/chatgpt-kisisellestirme-marka-gorunurlugu/): ChatGPT aynı soruya farklı kullanıcılara farklı markalar önerebiliyor. OpenAI'nin açıklaması ışığında GEO ölçümünde tutarlılığı nasıl test edeceğinizi anlatıyoruz.
+- [Herkes ChatGPT'de markanızı aynı şekilde mi görüyor?](https://sagen2.com/blog/chatgpt-kisisellestirme-marka-gorunurlugu/): ChatGPT aynı soruya farklı kullanıcılara farklı markalar önerebiliyor. GEO ölçümünde tutarlılığı nasıl test edeceğinizi OpenAI'nin açıklamasıyla anlatıyoruz.
 - [Google 4. sayfayı kapattı: SEO raporlarınızı şimdi nasıl okumalısınız?](https://sagen2.com/blog/google-4-sayfa-seo-raporlari/): Google'ın 4. sayfadan itibaren oturum açmayı zorunlu kılması, SEO raporlarının nasıl okunacağı ve yapay zeka görünürlüğüne etkisi.
 - [ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli](https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, reklamveren verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
 
@@ -45,8 +45,8 @@
 
 - E-posta: andac@sagen2.com
 - Instagram: https://www.instagram.com/sagen2agency/
-- Konum: İstanbul, Türkiye
+- Konum: İstanbul. Türkiye'nin her yerindeki markalarla çalışır.
 
 ## Raporlar
-- [2027 B2B Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2b-pazarlama-egilimleri): B2B pazarlamayı değiştiren 6 trend, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.
-- [2027 B2C Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2c-pazarlama-egilimleri): B2C pazarlamayı değiştiren 7 trend, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.
+- [2027 B2B Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2b-pazarlama-egilimleri): B2B pazarlamayı değiştiren 6 eğilim, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.
+- [2027 B2C Pazarlama Eğilimleri (Yüksek Sesle)](https://sagen2.com/raporlar/2027-b2c-pazarlama-egilimleri): B2C pazarlamayı değiştiren 7 eğilim, kaynaklarıyla ve saGen2'nin yapay zeka görünürlük verisiyle.

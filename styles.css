@@ -61,6 +61,7 @@ h1 { font-size: clamp(38px, 10.6vw, 170px); text-transform: uppercase; }
 .hero-h .h-big .acc { color: var(--accent); }
 h2 { font-size: clamp(36px, 7.6vw, 140px); }
 h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
+h2, h3 { text-wrap: balance; }
 .up { text-transform: uppercase; }
 .acc { color: var(--accent); }
 .pri { color: var(--primary); }
@@ -87,6 +88,7 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
   transition: transform .2s ease, background-color .2s ease, color .2s ease;
 }
 .pill:hover { transform: translateY(-2px); }
+.pill:active { transform: none; }
 .pill-acc { background: var(--accent); color: var(--ink); }
 .pill-acc-pri { background: var(--primary); color: var(--paper); border-color: var(--primary); }
 .pill-out { background: transparent; color: inherit; border-color: currentColor; }
@@ -129,6 +131,13 @@ h3 { margin: 0; line-height: 1; letter-spacing: -0.03em; }
 @media (max-width: 899.98px) {
   .nav { display: none; }
   .menu-btn { display: inline-flex; }
+}
+@media (max-width: 359.98px) {
+  .hdr, .hdr-r { gap: 6px; }
+  .hdr .logo { font-size: 24px; }
+  .hdr .lang a { padding: 0 3px; }
+  .hdr .menu-btn { padding: .5em .8em; }
+  h2 { font-size: 32px; }
 }
 /* Blog link added to the nav: keep the header on one line just above the mobile breakpoint */
 @media (min-width: 900px) and (max-width: 1023.98px) { .nav ul { gap: 14px; } .nav a:not(.pill) { white-space: nowrap; } }
@@ -239,7 +248,10 @@ p.big-line { margin-top: .7em; }
   display: grid; grid-template-columns: 90px minmax(0, 1fr) minmax(0, 1.15fr); gap: 8px 32px;
   align-items: baseline; padding: clamp(22px, 3vh, 34px) 0; border-top: 2px solid var(--ink);
 }
-.num { color: var(--primary); font-size: 26px; }
+.num { color: var(--primary); font-size: 26px; font-variant-numeric: tabular-nums; }
+.svc a { color: inherit; text-decoration: none; }
+.svc p a { text-decoration: underline; text-underline-offset: 4px; }
+.svc h3 a:hover { color: var(--primary); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
 .svc h3 { font-size: clamp(26px, 2.6vw, 40px); }
 .svc p { margin: 0; color: var(--muted-on-light); }
 @media (max-width: 899.98px) {
@@ -273,6 +285,7 @@ p.big-line { margin-top: .7em; }
 
 /* ---------- 10. İletişim ---------- */
 .iletisim h2 { font-size: clamp(38px, 8.6vw, 156px); }
+@media (max-width: 359.98px) { .iletisim h2 { font-size: 31px; } }
 .alt-contact { margin: 16px 0 0; font-size: 17px; color: var(--paper); }
 .alt-contact a { font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .foot {

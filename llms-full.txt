@@ -59,16 +59,18 @@ saGen2, İstanbul merkezli, tam hizmet veren bir dijital pazarlama ajansı. B2B 
 - Reklam yönetimi: ChatGPT Ads, Meta ve Instagram, LinkedIn ve TikTok reklamlarının kurulumu, yönetimi ve raporlanması. (https://sagen2.com/hizmetler/reklam-yonetimi)
 - Influencer pazarlaması: Markanıza gerçekten uyan içerik üreticilerini bulmak, iş birliğini kurgulamak ve sonucunu ölçmek. (https://sagen2.com/hizmetler/influencer-pazarlamasi)
 - PR ve itibar yönetimi: Basın ilişkileri, yönetici röportajları, kriz iletişimi, ödül başvuruları ve etkinlikler. (https://sagen2.com/hizmetler/pr-ve-itibar-yonetimi)
-- Strateji ve danışmanlık: Dışarıdan pazarlama yöneticiliği, yapay zeka ve GEO atölyeleri, trend raporları, e-posta otomasyonu ve pazarlama ajanları. (https://sagen2.com/hizmetler/strateji-ve-danismanlik)
+- Strateji ve danışmanlık: Dışarıdan pazarlama yöneticiliği, yapay zeka ve GEO atölyeleri, eğilim raporları, e-posta otomasyonu ve pazarlama ajanları. (https://sagen2.com/hizmetler/strateji-ve-danismanlik)
 - Web sitesi ve dönüşüm: Kurumsal siteler, landing page'ler, dönüşüm optimizasyonu, UX denetimi ve ek hizmet olarak marka kimliği. (https://sagen2.com/hizmetler/web-sitesi-ve-donusum)
 
 Çoğu marka bize tek bir ihtiyaçla geliyor: bir site, bir lansman, düşen bir trafik grafiği. İlk görüşmede o ihtiyacı dinliyor, sonra çevresine bakıyoruz. Bazen asıl sorun başka bir yerde çıkıyor; bazen de tek bir hizmet yetiyor.
 
-Sürekli işleri 6 ila 12 aylık, yenilenebilir dönemlerle yürütüyoruz. Lansman, site yapımı ya da atölye gibi işleri proje olarak da alıyoruz. Yurt dışına satış yapan üreticiler için ihracatçılara özel yapay zeka görünürlüğü çalışmamız ayrı bir sayfada. Ekibimizi ve nasıl çalıştığımızı Hakkımızda sayfasında anlattık.
+Sürekli işleri 6 ila 12 aylık, yenilenebilir dönemlerle yürütüyoruz. İstanbul'dayız, Türkiye'nin her yerindeki markalarla çalışıyoruz. Lansman, site yapımı ya da atölye gibi işleri proje olarak da alıyoruz. Yurt dışına satış yapan üreticiler için ihracatçılara özel yapay zeka görünürlüğü çalışmamız ayrı bir sayfada. Ekibimizi ve nasıl çalıştığımızı Hakkımızda sayfasında anlattık.
 
 ## Yapay zeka görünürlüğü ve GEO hizmeti
 
 Adres: https://sagen2.com/hizmetler/yapay-zeka-gorunurlugu
+
+Yapay zeka görünürlüğü (GEO) hizmetimizle, ChatGPT, Gemini ve Google AI Overviews cevaplarında yer almak isteyen B2B ve B2C markaların sitesini, içeriğini ve marka bilgisini bu sistemlere hazırlıyoruz.
 
 saGen2'nin yapay zeka görünürlüğü (GEO) hizmeti, markanızın ChatGPT, Gemini, Perplexity ve Google AI Overviews cevaplarında doğru bilgiyle anılmasını ve önerilmesini hedefler. İstanbul merkezli ekibimiz B2B ve B2C markalar için sitenin teknik altyapısını, içeriğini ve marka bilgisini düzenler, sonucu kendi geliştirdiğimiz Citehound ile ölçer ve her ay raporlar.
 
@@ -115,7 +117,7 @@ Sonra SEO tarafını kimin üstlendiğine bakın. Yapay zeka asistanları cevap 
 
 Garanti veren tekliflere mesafeli durun. ChatGPT'nin kimi önereceğine hiçbir ajans karar veremez. Yapılabilecek iş, markanızla ilgili bilgiyi doğru, tutarlı ve bulunabilir hale getirmek ve değişimi düzenli ölçmektir.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 GEO nedir?GEO (generative engine optimization), markanızın ChatGPT, Gemini, Perplexity ve Google AI Overviews gibi üretken yapay zeka sistemlerinin cevaplarında doğru şekilde anılması için yapılan çalışmanın adı. Teknik altyapıyı, içeriği ve marka bilgisinin web'deki tutarlılığını kapsar. Bazı kaynaklarda AEO (answer engine optimization) olarak da geçer.
@@ -137,6 +139,8 @@ EkipsaGen2 hakkında→
 ## SEO hizmeti ve arama motoru optimizasyonu
 
 Adres: https://sagen2.com/hizmetler/seo
+
+SEO hizmetimizle, Google'da daha çok bulunmak isteyen markaların, yerel işletmelerin ve e-ticaret sitelerinin teknik altyapısını, içeriğini ve bağlantılarını güçlendiriyoruz.
 
 saGen2'nin SEO hizmeti, sitenizin Google'da ilgili aramalarda bulunmasını ve tıklanmasını sağlayan teknik, içerik ve bağlantı çalışmalarını kapsar. İstanbul merkezli ekibimiz B2B ve B2C markalar, yerel işletmeler ve e-ticaret siteleri için teknik SEO, sayfa içi optimizasyon, bağlantı kazanımı, yerel SEO ve e-ticaret SEO'su yürütür; Türkçe ve İngilizce sitelerle çalışır.
 
@@ -169,7 +173,7 @@ Nasıl çalışıyoruz
 
 SEO'nun etkisi zamanla birikir. Bu yüzden işi çoğunlukla 6 ila 12 aylık, yenilenebilir bir çalışma olarak kuruyoruz. Kapsamı sitenizin büyüklüğüne, teknik durumuna ve hedef pazarlarınıza göre belirliyoruz; hazır bir paket sunmuyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 SEO ile GEO arasındaki fark nedir?SEO, sitenizin Google gibi arama motorlarının sonuç listelerinde yer almasıyla ilgilenir. GEO ise ChatGPT ve Gemini gibi yapay zeka asistanlarının verdiği cevaplarda anılmanızla. İkisi aynı teknik zemini paylaştığı için birlikte planlamak daha verimli.
@@ -190,6 +194,8 @@ EkipsaGen2 hakkında→
 ## İçerik pazarlaması ve metin yazarlığı hizmeti
 
 Adres: https://sagen2.com/hizmetler/icerik-pazarlamasi
+
+İçerik pazarlaması hizmetimizle, düzenli ve okunan içeriğe ihtiyaç duyan B2B ve B2C markaların blog yazılarını, raporlarını ve web metinlerini planlayıp yazıyoruz.
 
 saGen2'nin içerik pazarlaması hizmeti, müşterilerinizin gerçekten okuduğu, kaydettiği ve paylaştığı içerikleri planlayıp üretmeyi kapsar. İstanbul merkezli ekibimiz B2B ve B2C markalar için blog yazıları, raporlar, web metinleri, yönetici yazıları, newsletter, podcast ve YouTube içerikleri hazırlar. Türkçe ve İngilizce çalışır, yapay zekayı iş akışına kontrollü biçimde katar.
 
@@ -223,7 +229,7 @@ Nasıl çalışıyoruz
 
 İçerik birikerek çalışan bir iş. Tek tek yazılar yerine aylık bir üretim düzeniyle, genellikle 6 ila 12 aylık dönemler halinde çalışıyoruz; dönem sonunda planı yeniden kurup devam ediyoruz. Hacmi, formatları ve kanalları her markaya göre belirlediğimiz için sabit bir paketimiz yok.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 İçerik pazarlaması ajansı ne iş yapar?Markanın hedef kitlesi için faydalı içerikleri planlar, üretir ve dağıtır; amaç ilgi ve güven kazanmaktır. Bizde bu iş strateji, yazım, görsel ve video üretimi ile dağıtımı birlikte kapsıyor.
@@ -244,6 +250,8 @@ EkipsaGen2 hakkında→
 ## Sosyal medya yönetimi ve LinkedIn yönetimi hizmeti
 
 Adres: https://sagen2.com/hizmetler/sosyal-medya-yonetimi
+
+Sosyal medya yönetimi hizmetimizle, hesaplarını düzenli tutmaya vakti ya da ekibi yetmeyen B2B ve B2C markaların Instagram, LinkedIn ve TikTok hesaplarını yönetiyoruz.
 
 saGen2'nin sosyal medya yönetimi hizmeti, markanızın Instagram, LinkedIn, TikTok ve diğer kanallardaki hesaplarının planlanmasını, içerik üretimini, topluluk yönetimini ve raporlanmasını kapsar. İstanbul merkezli ekibimiz B2B ve B2C markalar için kampanya fikrinden grafik tasarıma, fotoğraftan kısa videoya kadar işi tek ekipte yürütür.
 
@@ -277,7 +285,7 @@ Nasıl çalışıyoruz
 
 Sosyal medyada süreklilik her şeyden önce gelir, bu yüzden bu işi tek seferlik değil 6 ila 12 aylık, yenilenebilir dönemlerle yürütüyoruz. Kanal sayısı, içerik hacmi ve topluluk yönetiminin yoğunluğu her markada farklı olduğu için kapsamı ve fiyatı size özel belirliyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 Sosyal medya yönetimi hizmeti neleri kapsar?Bizde strateji, aylık içerik planı, tasarım ve video üretimi, yayınlama, yorum ve mesaj yönetimi ile aylık raporlamayı kapsıyor. Reklam yönetimini isterseniz aynı ekip içinde ekleyebiliyoruz.
@@ -299,6 +307,8 @@ EkipsaGen2 hakkında→
 ## Reklam yönetimi: ChatGPT Ads, Meta, LinkedIn ve TikTok
 
 Adres: https://sagen2.com/hizmetler/reklam-yonetimi
+
+Reklam yönetimi hizmetimizle, bütçesinin karşılığını net görmek isteyen B2B ve B2C markaların ChatGPT Ads, Meta, LinkedIn ve TikTok kampanyalarını kuruyor ve yönetiyoruz.
 
 saGen2'nin reklam yönetimi hizmeti, ChatGPT Ads, Meta (Facebook ve Instagram), LinkedIn ve TikTok reklamlarının planlanmasını, kurulumunu, kreatif üretimini, optimizasyonunu ve raporlanmasını kapsar. İstanbul merkezli ekibimiz B2B'de nitelikli talep, B2C'de satış ve bilinirlik hedefleyen markalar için kampanyaları baştan sona yönetir.
 
@@ -332,7 +342,7 @@ Nasıl çalışıyoruz
 
 Sürekli kampanyaları 6 ila 12 aylık, yenilenebilir dönemlerle yönetiyoruz; lansman gibi tek seferlik işleri proje olarak ele alıyoruz. Kapsamı yönettiğimiz kanal sayısına ve kreatif ihtiyacına göre her müşteri için ayrı çıkarıyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 ChatGPT Ads nedir?ChatGPT Ads, ChatGPT içinde sponsorlu olarak gösterilen reklamlar. Markalara, ürünlerinin çözebileceği bir sorunu araştıran kullanıcılarla temas kurma imkanı veriyor. Kanalı ve ilk verileri blogumuzdaki rehberde ayrıntılı anlattık.
@@ -354,6 +364,8 @@ EkipsaGen2 hakkında→
 ## Influencer pazarlaması hizmeti
 
 Adres: https://sagen2.com/hizmetler/influencer-pazarlamasi
+
+Influencer pazarlaması hizmetimizle, ürününü güvenilen seslerle anlatmak isteyen B2C ve B2B markalar için doğru içerik üreticilerini buluyor, iş birliğini yönetiyor ve sonucunu ölçüyoruz.
 
 saGen2'nin influencer pazarlaması hizmeti, markanıza gerçekten uyan içerik üreticilerini bulmayı, iş birliğini baştan sona kurgulamayı ve sonucunu ölçmeyi kapsar. İstanbul merkezli ekibimiz B2C ürün lansmanlarından B2B sektörlerdeki uzman seslere kadar farklı ölçeklerde iş birlikleri yönetir; Instagram, TikTok, YouTube ve LinkedIn'de çalışır.
 
@@ -384,7 +396,7 @@ Nasıl çalışıyoruz
 
 İş birliklerini tek bir lansman için proje olarak ya da marka elçisi programı şeklinde 6 ila 12 aylık, yenilenebilir dönemlerle yürütüyoruz. Üretici sayısı ve iş birliği türü her markada farklı olduğu için kapsamı ve fiyatı ayrı çıkarıyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 Influencer pazarlaması ajansı ne yapar?Markaya uygun içerik üreticilerini bulur, iş birliğini planlar, üreticiyle iletişimi ve onay süreçlerini yönetir ve sonunda sonucu ölçer. Bizde bu süreç içerik fikri ve reklam kullanımıyla birlikte ele alınıyor.
@@ -406,6 +418,8 @@ EkipsaGen2 hakkında→
 ## PR ve itibar yönetimi hizmeti
 
 Adres: https://sagen2.com/hizmetler/pr-ve-itibar-yonetimi
+
+PR ve itibar yönetimi hizmetimizle, basında doğru hikayeyle yer almak ya da bir krizi iyi yönetmek isteyen B2B ve B2C markaların basın ilişkilerini yürütüyoruz.
 
 saGen2'nin PR ve itibar yönetimi hizmeti; basın ilişkilerini, yönetici röportajlarını, kriz iletişimini, ödül başvurularının yazımını ve etkinlik iletişimini kapsar. İstanbul merkezli ekibimiz B2B ve B2C markaların doğru yayınlarda, doğru hikayeyle yer almasını sağlar ve itibarı zor anlarda da korur. Türkçe ve İngilizce çalışırız.
 
@@ -438,7 +452,7 @@ Nasıl çalışıyoruz
 
 Basın ilişkileri süreklilik ve güven ister; bu yüzden PR'ı çoğunlukla 6 ila 12 aylık, yenilenebilir dönemlerle yürütüyoruz. Kriz iletişimi, ödül başvurusu ya da tek bir lansman için proje bazlı da çalışıyoruz. Her durumda kapsamı ve fiyatı size göre belirliyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 PR ajansı ne iş yapar?Bir PR ajansı markanın basınla ve kamuoyuyla ilişkisini yönetir: haber değeri olan konuları bulur, gazetecilerle iletişim kurar, röportaj ve görüş yazıları ayarlar, itibarı riske giren durumlarda iletişimi yönetir. Bizde bu iş içerik ve sosyal medya ile aynı ekipte yürüyor.
@@ -461,13 +475,15 @@ EkipsaGen2 hakkında→
 
 Adres: https://sagen2.com/hizmetler/strateji-ve-danismanlik
 
-saGen2'nin strateji ve danışmanlık hizmeti; dışarıdan pazarlama yöneticiliğini (fractional CMO), yapay zeka ve GEO atölyelerini, B2B ve B2C için ayrı hazırlanan trend raporlarını, e-posta pazarlamasını, pazarlama otomasyonunu ve pazarlama ajanlarının kurulumunu kapsar. İstanbul merkezli ekibimiz, pazarlama kararlarını veriye dayandırmak isteyen şirketlerle çalışır.
+Strateji ve danışmanlık hizmetimizle, pazarlamasını yönetecek deneyimli bir ekibe ihtiyaç duyan şirketlere dışarıdan pazarlama yöneticiliği, atölye ve otomasyon desteği veriyoruz.
+
+saGen2'nin strateji ve danışmanlık hizmeti; dışarıdan pazarlama yöneticiliğini (fractional CMO), yapay zeka ve GEO atölyelerini, B2B ve B2C için ayrı hazırlanan eğilim raporlarını, e-posta pazarlamasını, pazarlama otomasyonunu ve pazarlama ajanlarının kurulumunu kapsar. İstanbul merkezli ekibimiz, pazarlama kararlarını veriye dayandırmak isteyen şirketlerle çalışır.
 
 Kimler için
 
 Tam zamanlı bir pazarlama direktörü işe almak için erken ama pazarlamayı yönetecek deneyimli birine ihtiyacınız var. Dışarıdan pazarlama yöneticiliği tam bu ara dönem için.
 Ekibiniz yapay zeka araçlarını kullanmaya başladı ama herkes kendi bildiği gibi kullanıyor. Ya da yönetim “ChatGPT bizi nasıl anlatıyor?” diye sordu ve cevabı kimse bilmiyor. Atölyelerimiz bu iki durum için tasarlandı.
-E-posta listeniz var ama ya hiç kullanılmıyor ya da herkese aynı bülten gidiyor. Satış ekibiniz potansiyel müşterileri elle takip ediyor ve bu iş bir otomasyonla düzene girebilir. Yeni bir pazara girmeden ya da yeni yılı planlamadan önce sektörünüzdeki değişimi görmek istiyorsanız, B2B ve B2C için ayrı hazırladığımız trend raporları bu kararlara zemin olur.
+E-posta listeniz var ama ya hiç kullanılmıyor ya da herkese aynı bülten gidiyor. Satış ekibiniz potansiyel müşterileri elle takip ediyor ve bu iş bir otomasyonla düzene girebilir. Yeni bir pazara girmeden ya da yeni yılı planlamadan önce sektörünüzdeki değişimi görmek istiyorsanız, B2B ve B2C için ayrı hazırladığımız eğilim raporları bu kararlara zemin olur.
 
 Ne yapıyoruz
 
@@ -475,7 +491,7 @@ Ne yapıyoruz
 Dışarıdan pazarlama yöneticiliği (fractional CMO): Pazarlama planı, bütçe, ajans ve ekip koordinasyonu, yönetime düzenli raporlama.
 Konumlandırma ve mesaj çalışması: Kime ne söyleyeceğinizi ve rakiplerden nasıl ayrışacağınızı netleştiren yazılı bir belge.
 Yapay zeka ve GEO atölyeleri: Ekibinize, kendi markanızın yapay zeka cevaplarındaki durumu üzerinden uygulamalı eğitim.
-B2B ve B2C trend raporları: Sektörünüze göre ayrı hazırlanan, karar almaya yönelik raporlar.
+B2B ve B2C eğilim raporları: Sektörünüze göre ayrı hazırlanan, karar almaya yönelik raporlar.
 E-posta pazarlaması: Liste yapısı, segmentasyon, bülten ve kampanya akışları.
 Pazarlama otomasyonu: Karşılama, potansiyel müşteri besleme ve satış ekibine devir akışları.
 Pazarlama ajanları: Raporlama, içerik taslakları ve rakip takibi gibi tekrar eden işler için yapay zeka ajanları ve iş akışları.
@@ -490,9 +506,9 @@ Nasıl çalışıyoruz
 
 1GörüşmelerYönetim ve satış ekibinizle konuşur, mevcut verileri ve geçmiş çalışmaları inceleriz.2Yazılı öneriDurum tespitini ve önerilerimizi öncelik sırasıyla sunarız.3UygulamaOnaylanan planı ya kendimiz uygularız ya da ekibinizin uygulamasına eşlik ederiz.4Düzenli takipBelirli aralıklarla ilerlemeye bakar, gerektiğinde planı değiştiririz.
 
-Dışarıdan pazarlama yöneticiliği ve otomasyon kurulumları süreklilik ister; bunları 6 ila 12 aylık, yenilenebilir anlaşmalarla yürütüyoruz. Atölyeler ve trend raporları ise tek seferlik proje olarak da alınabiliyor. Kapsamı ve fiyatı her şirkette ayrı belirliyoruz.
+Dışarıdan pazarlama yöneticiliği ve otomasyon kurulumları süreklilik ister; bunları 6 ila 12 aylık, yenilenebilir anlaşmalarla yürütüyoruz. Atölyeler ve eğilim raporları ise tek seferlik proje olarak da alınabiliyor. Kapsamı ve fiyatı her şirkette ayrı belirliyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 Fractional CMO ne demek?Şirketin pazarlamasını tam zamanlı bir direktör yerine yarı zamanlı ya da belirli günlerde dışarıdan bir uzmanın yönetmesi demek. Strateji, bütçe ve ekip yönetimini, tam zamanlı bir işe alım yapmadan deneyimli birine emanet etmenizi sağlar.
@@ -500,7 +516,7 @@ Yapay zeka atölyesinde neler çalışılıyor?Atölyeyi ekibinizin işine göre
 Pazarlama ajanı nedir?Belirli bir pazarlama işini, örneğin haftalık rapor hazırlamayı ya da rakip içeriklerini takip etmeyi, yapay zeka modelleri ve otomasyon araçlarıyla büyük ölçüde kendi başına yürüten bir iş akışı. Kurulumu sizin araçlarınıza göre yapıyor, insan onayını gereken yerlerde akışta tutuyoruz.
 E-posta pazarlaması için hangi araçla çalışıyorsunuz?Mevcut bir aracınız varsa onunla çalışıyoruz. Yoksa ihtiyacınıza, bütçenize ve verilerin nerede tutulacağına göre bir araç öneriyoruz.
 Danışmanlık ücreti nasıl belirleniyor?Dışarıdan pazarlama yöneticiliğinde ayda kaç gün çalışılacağı, atölyelerde katılımcı sayısı ve içerik, otomasyonda ise kurulacak akışların karmaşıklığı fiyatı belirliyor. Kapsamı ve fiyatı her müşteri için ayrı çıkarıyoruz.
-Trend raporu nasıl hazırlanıyor?B2B ve B2C için ayrı raporlar hazırlıyoruz, çünkü iki tarafta karar verme biçimi ve izlenmesi gereken sinyaller farklı. Raporu sektörünüze ve önünüzdeki kararlara göre kuruyor, genel bir liste yerine bunun sizin için ne anlama geldiğini yazıyoruz.
+Eğilim raporu nasıl hazırlanıyor?B2B ve B2C için ayrı raporlar hazırlıyoruz, çünkü iki tarafta karar verme biçimi ve izlenmesi gereken sinyaller farklı. Raporu sektörünüze ve önünüzdeki kararlara göre kuruyor, genel bir liste yerine bunun sizin için ne anlama geldiğini yazıyoruz.
 
 
 İlgili hizmetler
@@ -514,6 +530,8 @@ EkipsaGen2 hakkında→
 ## Web sitesi, landing page ve dönüşüm optimizasyonu
 
 Adres: https://sagen2.com/hizmetler/web-sitesi-ve-donusum
+
+Web sitesi ve dönüşüm hizmetimizle, sitesini yenilemek ya da daha çok ziyaretçiyi müşteriye çevirmek isteyen B2B ve B2C markalara web sitesi ve landing page yapıyoruz.
 
 saGen2'nin web sitesi ve dönüşüm hizmeti; kurumsal web sitelerinin ve landing page'lerin tasarımını ve yapımını, dönüşüm oranı optimizasyonunu (CRO) ve kullanıcı deneyimi (UX) denetimlerini kapsar. İstanbul merkezli ekibimiz B2B ve B2C markalar için hızlı, okunaklı, arama motorlarına ve yapay zekaya açık siteler kurar. Marka kimliği tasarımı ayrıca kapsamlanan bir ek hizmettir.
 
@@ -545,7 +563,7 @@ Nasıl çalışıyoruz
 
 Site yapımı ve landing page'ler çoğunlukla proje olarak ilerliyor. Dönüşüm optimizasyonu ise sürekli test ve düzeltme gerektirdiği için 6 ila 12 aylık, yenilenebilir bir çalışma olarak daha anlamlı. Her iki durumda da kapsamı ve fiyatı projenize göre çıkarıyoruz.
 
-Sık sorulan sorular
+Sık sorulanlar
 
 
 Web sitesi projesi nasıl ilerliyor?İçerik ve sayfa yapısıyla başlıyor, tasarım ve yapımla devam ediyor, testlerle bitiyor. Süre sayfa sayısına, dil sayısına ve içeriklerin hazır olup olmamasına göre değiştiği için takvimi kapsamla birlikte belirliyoruz.
