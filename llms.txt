@@ -29,6 +29,7 @@
 ## Blog
 
 - [Blog](https://sagen2.com/blog/): Pazarlama, yapay zeka görünürlüğü ve yeni reklam modelleri üzerine yazılar.
+- [Google Ads'de B2B Lead Generation: Daha çok form mu, daha nitelikli müşteri mi?](https://sagen2.com/blog/google-ads-b2b-lead-generation-nitelikli-musteri/): Google Ads kampanyalarında daha çok form mu, daha nitelikli müşteri mi? B2B lead generation stratejinizi gerçek satış fırsatlarına göre geliştirin.
 - [Herkes ChatGPT'de markanızı aynı şekilde mi görüyor?](https://sagen2.com/blog/chatgpt-kisisellestirme-marka-gorunurlugu/): ChatGPT aynı soruya farklı kullanıcılara farklı markalar önerebiliyor. GEO ölçümünde tutarlılığı nasıl test edeceğinizi OpenAI'nin açıklamasıyla anlatıyoruz.
 - [Google 4. sayfayı kapattı: SEO raporlarınızı şimdi nasıl okumalısınız?](https://sagen2.com/blog/google-4-sayfa-seo-raporlari/): Google'ın 4. sayfadan itibaren oturum açmayı zorunlu kılması, SEO raporlarının nasıl okunacağı ve yapay zeka görünürlüğüne etkisi.
 - [ChatGPT Ads: B2B Pazarlamada Yeni Bir Mecra, Yeni Bir Müşteri Edinme Modeli](https://sagen2.com/blog/chatgpt-ads-b2b-pazarlama-rehberi/): ChatGPT Ads'in nasıl çalıştığı, reklamveren verileri, LinkedIn Ads karşılaştırması ve ilk kampanya için yol haritası.
